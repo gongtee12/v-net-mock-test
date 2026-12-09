@@ -353,6 +353,8 @@ document.getElementById("registerForm").addEventListener(
         const name =
             document.getElementById("studentName").value.trim();
 
+        const prefix = document.getElementById("studentPrefix").value;
+
         const age =
             Number(document.getElementById("studentAge").value);
 
@@ -366,7 +368,7 @@ document.getElementById("registerForm").addEventListener(
             document.getElementById("studentEmail").value.trim();
 
         // ตรวจสอบข้อมูล
-        if (!name || !school || !level || !email) {
+        if (!prefix || !name || !school || !level || !email) {
             showNotice("กรุณากรอกข้อมูลให้ครบถ้วน");
             return;
         }
@@ -384,7 +386,8 @@ document.getElementById("registerForm").addEventListener(
         // บันทึกข้อมูลผู้เข้าสอบ
         // (เก็บไว้ในเบราว์เซอร์จนกว่าจะกดออกจากระบบ)
         setCandidate({
-            name,
+            name: prefix + name,
+            prefix: prefix,
             age,
             school,
             level,
@@ -444,7 +447,9 @@ function setCandidate(data) {
     `;
 
     // เติมข้อมูลกลับในฟอร์มลงทะเบียน
-    document.getElementById("studentName").value = candidate.name;
+    const pre = candidate.prefix || "";
+    document.getElementById("studentPrefix").value = pre;
+    document.getElementById("studentName").value = candidate.name.slice(pre.length);
     document.getElementById("studentAge").value = candidate.age;
     document.getElementById("studentSchool").value = candidate.school;
     document.getElementById("studentLevel").value = candidate.level;
