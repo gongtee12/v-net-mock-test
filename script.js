@@ -174,6 +174,8 @@ let examFinished = false;
 let attemptId = null;
 let maxReached = 0; // ข้อที่ไกลที่สุดที่เคยไปถึง (ย้อนกลับได้ แต่ข้ามไปข้างหน้าไม่ได้)
 let examStartTime = 0;
+let leaveCount = 0;
+let isAway = false;
 
 
 // ========================================
@@ -300,7 +302,11 @@ function showPage(pageId) {
         showNotice("ไม่สามารถเปลี่ยนข้อมูลระหว่างทำข้อสอบได้");
         pageId = "examPage";
     }
-
+ 
+    if (examStarted && !examFinished && pageId !== "examPage") {
+    showNotice("ไม่สามารถออกจากหน้าสอบได้ระหว่างทำข้อสอบ");
+    pageId = "examPage";
+    }
     document.querySelectorAll(".page").forEach(page => {
         page.classList.remove("active");
     });
@@ -474,11 +480,14 @@ function restoreCandidate() {
 // ออกจากระบบ: ลบข้อมูลผู้เข้าสอบทั้งหมด
 function logout() {
 
-    let message = "ออกจากระบบและลบข้อมูลที่กรอกไว้หรือไม่?";
-
+    // ===== เพิ่มใหม่ =====
     if (examStarted && !examFinished) {
-        message += "\nการสอบที่กำลังทำอยู่จะถูกยกเลิก";
+        showNotice("ไม่สามารถออกจากระบบได้ระหว่างทำข้อสอบ");
+        return;
     }
+    // ===== จบส่วนที่เพิ่ม =====
+
+    let message = "ออกจากระบบและลบข้อมูลที่กรอกไว้หรือไม่?";
 
     showDialog({
         title: "ออกจากระบบ",
@@ -503,6 +512,12 @@ function logout() {
 
 // กลับหน้าแรก: ล้างผลการสอบ แต่ยังเก็บข้อมูลผู้เข้าสอบไว้
 function goHome() {
+
+    if (examStarted && !examFinished) {
+        showNotice("ไม่สามารถออกจากหน้าสอบได้ระหว่างทำข้อสอบ");
+        return;
+    }
+    document.body.classList.remove("exam-locked");
 
     clearInterval(timerInterval);
 
@@ -538,6 +553,7 @@ function startExam() {
     }
 
     examStarted = true;
+    document.body.classList.add("exam-locked");
     attemptId = makeId();
     examStartTime = Date.now();
     maxReached = 0;
@@ -892,6 +908,8 @@ function finishExam(timeUp = false) {
 
     examFinished = true;
 
+    document.body.classList.remove("exam-locked");
+
     clearInterval(timerInterval);
 
     closeSubmitModal();
@@ -1074,6 +1092,7 @@ function sendResultToSheet(result) {
         percent: result.percent,
         status: result.status,
         durationSec: examStartTime
+        
             ? Math.round((Date.now() - examStartTime) / 1000)
             : 0,
         answers: userAnswers.map((a, i) => (questions[i].id + 1) + ":" + (a === null ? "-" : String.fromCharCode(65 + questions[i].order[a]))).join(",")
@@ -1087,7 +1106,7 @@ function sendResultToSheet(result) {
 }
 
 // ส่งความคืบหน้า (ใครเริ่มสอบ/ถึงข้อไหน) ไปที่แท็บ "กำลังสอบ" แบบไม่รอผล
-function sendProgress() {
+function sendProgress(event = "progress") {
 
     if (!SHEET_URL || !candidate || !attemptId) return;
 
@@ -1098,7 +1117,9 @@ function sendProgress() {
         name: candidate.name,
         school: candidate.school,
         questionNo: currentQuestion + 1,
-        answered: userAnswers.filter(a => a !== null).length
+        answered: userAnswers.filter(a => a !== null).length,
+        event: event,
+        leaveCount: leaveCount,
     };
 
     try {
@@ -1154,6 +1175,28 @@ if (SHEET_URL) {
             "ข้อมูลที่กรอก (ชื่อ-นามสกุล อายุ สถานศึกษา อีเมล) และผลสอบจะถูกบันทึกในเบราว์เซอร์ของคุณ และส่งไปเก็บใน Google Sheets ของผู้จัดสอบเพื่อใช้ในการประเมินผลเท่านั้น";
     }
 }
+function reportAway() {
+    if (!examStarted || examFinished || isAway) return;
+    isAway = true;
+    leaveCount++;
+    sendProgress("leave");
+}
+function reportBack() {
+    if (!isAway) return;
+    isAway = false;
+    sendProgress("return");
+    if (examStarted && !examFinished) {
+        showNotice("ระบบบันทึกว่าคุณออกจากหน้าสอบ " + leaveCount + " ครั้ง");
+    }
+}
+document.addEventListener("visibilitychange", () => {
+    document.hidden ? reportAway() : reportBack();
+});
+window.addEventListener("blur", reportAway);
+window.addEventListener("focus", reportBack);
+window.addEventListener("beforeunload", e => {
+    if (examStarted && !examFinished) { reportAway(); e.preventDefault(); e.returnValue = ""; }
+});
 
 restoreCandidate();
 flushPending();

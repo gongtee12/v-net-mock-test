@@ -950,4 +950,8 @@ footer span {
     .instruction-box {
         padding: 20px;
     }
+    .exam-locked nav,
+.exam-locked .logout-btn {
+    display: none;
+    }
 }
