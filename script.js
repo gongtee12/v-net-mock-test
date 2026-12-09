@@ -172,6 +172,7 @@ let examStarted = false;
 
 let examFinished = false;
 let attemptId = null;
+let maxReached = 0; // ข้อที่ไกลที่สุดที่เคยไปถึง (ย้อนกลับได้ แต่ข้ามไปข้างหน้าไม่ได้)
 let examStartTime = 0;
 
 
@@ -539,6 +540,7 @@ function startExam() {
     examStarted = true;
     attemptId = makeId();
     examStartTime = Date.now();
+    maxReached = 0;
 
     currentQuestion = 0;
 
@@ -652,6 +654,9 @@ function renderQuestion() {
 
     nextBtn.disabled = userAnswers[currentQuestion] === null;
 
+    const prevBtn = document.getElementById("prevBtn");
+    prevBtn.disabled = currentQuestion === 0;
+
     nextBtn.textContent = isLast ? "ส่งข้อสอบ" : "ข้อถัดไป →";
 
 }
@@ -675,15 +680,36 @@ function nextQuestion() {
 
         currentQuestion++;
 
+        const isNew = currentQuestion > maxReached;
+        if (isNew) maxReached = currentQuestion;
+
         renderQuestion();
 
         renderQuestionNumbers();
 
-        sendProgress();
+        if (isNew) sendProgress();
 
     } else {
 
         confirmSubmit();
+
+    }
+
+}
+
+
+// ย้อนกลับไปดู/แก้คำตอบข้อก่อนหน้า
+function previousQuestion() {
+
+    if (!examStarted || examFinished) return;
+
+    if (currentQuestion > 0) {
+
+        currentQuestion--;
+
+        renderQuestion();
+
+        renderQuestionNumbers();
 
     }
 
@@ -717,7 +743,28 @@ function renderQuestionNumbers() {
             button.classList.add("current");
         }
 
-        button.disabled = true; // แสดงสถานะอย่างเดียว กดข้ามข้อไม่ได้
+        if (index > maxReached) {
+
+            // ยังไม่ถึงข้อนี้ กดข้ามไม่ได้
+            button.disabled = true;
+            button.classList.add("locked");
+
+        } else {
+
+            // ข้อที่ผ่านมาแล้วกดย้อนไปดู/แก้ได้
+            button.addEventListener("click", () => {
+
+                if (examFinished) return;
+
+                currentQuestion = index;
+
+                renderQuestion();
+
+                renderQuestionNumbers();
+
+            });
+
+        }
 
         container.appendChild(button);
 

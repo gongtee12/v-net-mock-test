@@ -577,7 +577,7 @@ body {
 
 .question-actions {
     display: flex;
-    justify-content: flex-end;
+    justify-content: space-between;
     gap: 10px;
     margin-top: 30px;
 }
@@ -612,8 +612,17 @@ body {
 }
 
 .number-btn:disabled {
-    cursor: default;
+    cursor: not-allowed;
     color: #2b2320;
+}
+
+.number-btn.locked {
+    opacity: 0.45;
+}
+
+.secondary-btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
 }
 
 .number-btn.answered,

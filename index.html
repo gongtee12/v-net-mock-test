@@ -283,6 +283,11 @@
                 <div id="optionsArea" class="options-area"></div>
 
                 <div class="question-actions">
+                    <button id="prevBtn" class="secondary-btn"
+                        onclick="previousQuestion()">
+                        ← ย้อนกลับ
+                    </button>
+
                     <button id="nextBtn" class="primary-btn"
                         onclick="nextQuestion()">
                         ข้อถัดไป →
@@ -292,7 +297,7 @@
 
             <aside class="question-sidebar">
                 <h3>รายการข้อสอบ</h3>
-                <p>ทำทีละข้อตามลำดับ ไม่สามารถข้ามข้อหรือย้อนกลับได้</p>
+                <p>ทำทีละข้อตามลำดับ ข้ามข้อที่ยังไม่ถึงไม่ได้ แต่กดย้อนไปดูหรือแก้คำตอบข้อที่ผ่านมาแล้วได้</p>
 
                 <div id="questionNumbers" class="number-grid"></div>
 
