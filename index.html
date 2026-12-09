@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ระบบจำลองการสอบ V-NET</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="brand">
+        <div class="brand-icon">OTP</div>
+        <div>
+            <h2>V-NET MOCK TEST</h2>
+            <span>ระบบจำลองการทดสอบออนไลน์</span>
+        </div>
+    </div>
+
+    <div class="header-right">
+        <span id="userStatus">ยังไม่ได้เข้าสู่ระบบ</span>
+
+        <button id="logoutBtn" class="logout-btn" onclick="logout()" hidden>ออกจากระบบ</button>
+    </div>
+</header>
+
+<!-- เมนูนำทาง -->
+<nav class="navbar">
+    <button class="nav-link active" data-page="homePage">หน้าแรก</button>
+    <button class="nav-link" data-page="registerPage">ลงทะเบียนเข้าสอบ</button>
+    <button class="nav-link" data-page="instructionPage">คำชี้แจง</button>
+    <button class="nav-link" data-page="examPage">ทำข้อสอบ</button>
+    <button class="nav-link" data-page="resultPage">ผลสอบ</button>
+    <button class="nav-link" data-page="reviewPage">ตรวจเฉลย</button>
+</nav>
+
+<main>
+
+    <!-- หน้าแรก -->
+    <section id="homePage" class="page active">
+        <div class="hero">
+            <div class="hero-text">
+                <span class="tag">ONLINE EXAMINATION SYSTEM</span>
+
+                <h1>ระบบจำลอง<br>การสอบ <span>V-NET</span></h1>
+
+                <p>
+                    เตรียมความพร้อมก่อนเข้าสู่การทดสอบ
+                    ผ่านระบบจำลองการสอบออนไลน์
+                    เพื่อทบทวนความรู้และประเมินความเข้าใจของตนเอง
+                </p>
+
+                <button class="primary-btn" onclick="showPage('registerPage')">
+                    ลงทะเบียนเข้าสอบ →
+                </button>
+            </div>
+
+            <div class="hero-box">
+                <div class="hero-symbol">OTP</div>
+                <h3>V-NET</h3>
+                <p>Vocational National Educational Test</p>
+                <div class="line"></div>
+                <p class="small">ระบบจำลองการสอบสำหรับผู้เรียน</p>
+            </div>
+        </div>
+
+        <div class="info-section">
+            <h2>รายละเอียดการทดสอบ</h2>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="info-icon">📝</div>
+                    <h3>จำนวนข้อสอบ</h3>
+                    <p>10 ข้อ</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">⏱</div>
+                    <h3>เวลาทดสอบ</h3>
+                    <p>30 นาที</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">💻</div>
+                    <h3>รูปแบบ</h3>
+                    <p>ออนไลน์</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="notice">
+            <strong>หมายเหตุ</strong>
+            <p>
+                เว็บไซต์นี้เป็นระบบจำลองการสอบเพื่อการศึกษา
+                ไม่ใช่ระบบสอบจริงหรือเว็บไซต์ทางการของหน่วยงานผู้จัดสอบ V-NET
+            </p>
+        </div>
+    </section>
+
+
+    <!-- หน้าลงทะเบียน -->
+    <section id="registerPage" class="page">
+
+        <div class="section-heading">
+            <span class="tag">STUDENT REGISTRATION</span>
+            <h1>ลงทะเบียนเข้าสอบ</h1>
+            <p>กรุณากรอกข้อมูลให้ครบถ้วนก่อนเข้าสู่ระบบสอบ</p>
+        </div>
+
+        <div class="register-card">
+
+            <div class="register-title">
+                <div class="form-icon">👤</div>
+                <div>
+                    <h2>ข้อมูลผู้เข้าสอบ</h2>
+                    <p>กรอกข้อมูลส่วนตัวสำหรับการทำแบบทดสอบ</p>
+                </div>
+            </div>
+
+            <form id="registerForm">
+
+                <div class="form-grid">
+
+                    <div class="form-group full">
+                        <label for="studentName">ชื่อ-นามสกุล</label>
+                        <input
+                            type="text"
+                            id="studentName"
+                            placeholder="กรอกชื่อ-นามสกุล"
+                            maxlength="100"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="studentAge">อายุ</label>
+                        <input
+                            type="number"
+                            id="studentAge"
+                            placeholder="ระบุอายุ"
+                            min="1"
+                            max="100"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="studentLevel">ระดับการศึกษา</label>
+                        <select id="studentLevel" required>
+                            <option value="">เลือกระดับการศึกษา</option>
+                            <option value="ปวช.">ปวช.</option>
+                            <option value="ปวส.">ปวส.</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group full">
+                        <label for="studentSchool">สถานศึกษาที่กำลังศึกษาอยู่</label>
+                        <input
+                            type="text"
+                            id="studentSchool"
+                            placeholder="กรอกชื่อสถานศึกษา"
+                            maxlength="150"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group full">
+                        <label for="studentEmail">อีเมลที่ใช้สอบ</label>
+                        <input
+                            type="email"
+                            id="studentEmail"
+                            placeholder="example@email.com"
+                            maxlength="254"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <div class="privacy-note">
+                    <strong>คำแนะนำ</strong>
+                    <p id="privacyText">
+                        โปรดตรวจสอบข้อมูลก่อนยืนยันการลงทะเบียน
+                        ข้อมูลจะถูกเก็บไว้ในเบราว์เซอร์ของเครื่องนี้เท่านั้น
+                        จนกว่าจะกดออกจากระบบ และไม่มีการส่งไปจัดเก็บในฐานข้อมูลส่วนกลาง
+                    </p>
+                </div>
+
+                <button type="submit" class="primary-btn full-btn">
+                    ยืนยันการลงทะเบียน →
+                </button>
+
+            </form>
+        </div>
+    </section>
+
+
+    <!-- หน้าคำชี้แจง -->
+    <section id="instructionPage" class="page">
+
+        <div class="section-heading">
+            <span class="tag">EXAMINATION GUIDE</span>
+            <h1>คำชี้แจงการสอบ</h1>
+            <p>กรุณาอ่านรายละเอียดก่อนเริ่มทำแบบทดสอบ</p>
+        </div>
+
+        <div class="instruction-box">
+
+            <div id="candidateInfo" class="candidate-info"></div>
+
+            <h3>ข้อปฏิบัติในการทำแบบทดสอบ</h3>
+
+            <ol>
+                <li>แบบทดสอบมีจำนวนทั้งหมด 10 ข้อ</li>
+                <li>กำหนดเวลาทำแบบทดสอบ 30 นาที</li>
+                <li>ข้อสอบแต่ละข้อมีตัวเลือก 4 ตัวเลือก</li>
+                <li>เลือกคำตอบที่ถูกต้องที่สุดเพียงข้อเดียว</li>
+                <li>สามารถย้อนกลับไปแก้ไขคำตอบได้ก่อนส่งข้อสอบ</li>
+                <li>เมื่อหมดเวลาระบบจะส่งคำตอบโดยอัตโนมัติ</li>
+                <li>ตรวจสอบคำตอบให้เรียบร้อยก่อนส่งข้อสอบ</li>
+            </ol>
+
+            <div class="exam-details">
+                <div>
+                    <span>จำนวนข้อสอบ</span>
+                    <strong>10 ข้อ</strong>
+                </div>
+
+                <div>
+                    <span>เวลาทำข้อสอบ</span>
+                    <strong>30 นาที</strong>
+                </div>
+
+                <div>
+                    <span>คะแนนเต็ม</span>
+                    <strong>10 คะแนน</strong>
+                </div>
+            </div>
+
+            <button class="primary-btn full-btn" onclick="startExam()">
+                เริ่มทำแบบทดสอบ →
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- หน้าทำข้อสอบ -->
+    <section id="examPage" class="page">
+
+        <div class="exam-top">
+            <div>
+                <span class="tag">V-NET MOCK EXAM</span>
+                <h2>แบบทดสอบจำลอง</h2>
+            </div>
+
+            <div class="timer-box">
+                <span>เวลาคงเหลือ</span>
+                <strong id="timer">30:00</strong>
+            </div>
+        </div>
+
+        <div class="progress-area">
+            <div class="progress-label">
+                <span>ความคืบหน้าการทำข้อสอบ</span>
+                <strong id="progressText">0 / 10</strong>
+            </div>
+
+            <div class="progress-track">
+                <div id="progressBar"></div>
+            </div>
+        </div>
+
+        <div class="exam-layout">
+
+            <div class="question-box">
+                <div class="question-number" id="questionNumber">
+                    ข้อที่ 1
+                </div>
+
+                <h3 id="questionText"></h3>
+
+                <div id="optionsArea" class="options-area"></div>
+
+                <div class="question-actions">
+                    <button id="nextBtn" class="primary-btn"
+                        onclick="nextQuestion()">
+                        ข้อถัดไป →
+                    </button>
+                </div>
+            </div>
+
+            <aside class="question-sidebar">
+                <h3>รายการข้อสอบ</h3>
+                <p>ทำทีละข้อตามลำดับ ไม่สามารถข้ามข้อหรือย้อนกลับได้</p>
+
+                <div id="questionNumbers" class="number-grid"></div>
+
+                <div class="legend">
+                    <span><i class="dot answered"></i> ตอบแล้ว</span>
+                    <span><i class="dot unanswered"></i> ยังไม่ตอบ</span>
+                </div>
+            </aside>
+
+        </div>
+    </section>
+
+
+    <!-- หน้าผลสอบ -->
+    <section id="resultPage" class="page">
+
+        <div class="result-card">
+            <span class="tag">EXAMINATION RESULT</span>
+
+            <h1>สรุปผลการทดสอบ</h1>
+
+            <p id="resultName">ผู้เข้าสอบ</p>
+
+            <div class="score-circle">
+                <strong id="scoreText">0/10</strong>
+                <span>คะแนนที่ได้รับ</span>
+            </div>
+
+            <div class="result-stats">
+                <div>
+                    <strong id="correctCount">0</strong>
+                    <span>ตอบถูก</span>
+                </div>
+
+                <div>
+                    <strong id="wrongCount">0</strong>
+                    <span>ตอบผิด</span>
+                </div>
+
+                <div>
+                    <strong id="percentText">0%</strong>
+                    <span>คะแนนร้อยละ</span>
+                </div>
+            </div>
+
+            <p id="resultMessage" class="result-message"></p>
+
+            <button class="primary-btn" onclick="showReview()">
+                ตรวจสอบเฉลย
+            </button>
+
+            <button class="secondary-btn" onclick="goHome()">
+                กลับหน้าแรก
+            </button>
+        </div>
+    </section>
+
+
+    <!-- หน้าตรวจเฉลย -->
+    <section id="reviewPage" class="page">
+
+        <div class="section-heading">
+            <span class="tag">ANSWER REVIEW</span>
+            <h1>ตรวจสอบเฉลย</h1>
+            <p>ทบทวนคำตอบและศึกษาคำอธิบายแต่ละข้อ</p>
+        </div>
+
+        <div id="reviewArea"></div>
+
+        <button class="primary-btn" onclick="goHome()">
+            กลับหน้าแรก
+        </button>
+
+    </section>
+
+</main>
+
+<!-- หน้าต่างยืนยันการส่งข้อสอบ -->
+<div id="submitModal" class="modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true"
+         aria-labelledby="submitModalTitle">
+
+        <h3 id="submitModalTitle">ยืนยันการส่งข้อสอบ</h3>
+
+        <p id="submitUnanswered" class="modal-unanswered" hidden></p>
+
+        <p class="modal-note">
+            กรุณาตรวจข้อสอบอีกครั้งเพื่อความถูกต้อง
+            ถ้าคิดว่าตอบถูกแล้วสามารถกดต่อไปเพื่อส่งคำตอบได้
+        </p>
+
+        <div class="modal-actions">
+            <button class="secondary-btn" onclick="closeSubmitModal()">
+                กลับไปตรวจข้อสอบ
+            </button>
+
+            <button class="primary-btn" onclick="submitAnswers()">
+                ต่อไป: ส่งคำตอบ
+            </button>
+        </div>
+
+    </div>
+</div>
+
+<!-- หน้าต่างแจ้งเตือนกลางจอ (ใช้แทน alert / confirm) -->
+<div id="dialogModal" class="modal" hidden>
+    <div class="modal-box dialog-box" role="alertdialog" aria-modal="true"
+         aria-labelledby="dialogTitle" aria-describedby="dialogMessage">
+
+        <div class="modal-icon">!</div>
+
+        <h3 id="dialogTitle">แจ้งเตือน</h3>
+
+        <p id="dialogMessage" class="dialog-message"></p>
+
+        <div class="modal-actions">
+            <button id="dialogCancel" class="secondary-btn"
+                    onclick="closeDialog()" hidden></button>
+
+            <button id="dialogConfirm" class="primary-btn"
+                    onclick="confirmDialog()">ตกลง</button>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>V-NET MOCK TEST SYSTEM</p>
+    <span>ระบบจำลองการสอบเพื่อการศึกษา</span>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
