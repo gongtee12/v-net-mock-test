@@ -5,28 +5,33 @@
 // คลังข้อสอบตัวอย่าง
 const questionBank = [
     {
-        question: "ข้อใดเป็นคุณลักษณะที่สำคัญของผู้ปฏิบัติงานที่ดี",
+        topic: "สมรรถนะที่จำเป็นในการทำงาน",
+        question: "ข้อใดกล่าวถึงวิสัยทัศน์ (Vision) ขององค์กรได้ถูกต้องตามหลักการมากที่สุด",
         options: [
-            "ทำงานเฉพาะเมื่อมีคนสั่ง",
-            "มีความรับผิดชอบและตรงต่อเวลา",
-            "หลีกเลี่ยงการทำงานร่วมกับผู้อื่น",
-            "คำนึงถึงประโยชน์ส่วนตนเป็นหลัก"
+            "การระบุเหตุและผลของการดำเนินอยู่ขององค์กร",
+            "กรอบในการตัดสินใจและมาตรฐานสำหรับวัดผลการดำเนินงาน",
+            "เป้าหมายระยะสั้นที่สามารถวัดผลได้ชัดเจน",
+            "กฏระเบียบที่เป็นทางงการซึ่งทุกคนต้องปฏิบัติตาม",
+            "ภาพอนาคตที่องค์กาต้องการจะให้เกิดขึ้นในระยะยาว"
         ],
-        answer: 1,
-        explanation: "ความรับผิดชอบและการตรงต่อเวลาเป็นคุณลักษณะสำคัญของผู้ปฏิบัติงาน"
+        answer: 4,
+        explanation: "วิสัยทัสน์ คือ ภาพอนาคตขององค์กรและการสร้างแรงบันดาลใจให้แก่บุคลากรทุกคนภายในองค์กร"
     },
     {
-        question: "หากพบปัญหาในการทำงานเป็นทีม ควรปฏิบัติอย่างไร",
+        topic: "สมรรถนะที่จำเป็นในการทำงาน",
+        question: "ข้อใดคือคำนิยามของภารกิจ (Mission) ขององค์กร ",
         options: [
-            "ตำหนิเพื่อนร่วมงานทันที",
-            "หยุดทำงานโดยไม่แจ้งใคร",
-            "พูดคุยและร่วมกันหาแนวทางแก้ไข",
-            "ปล่อยให้ปัญหาเกิดขึ้นต่อไป"
+            "สิ่งที่องค์กรคาดหวังให้เกิดขึ้นในอนาคต",
+            "ผลลัพธ์ที่องค์กรต้องการบรรลุเป้าหมายในภาพกว้าง",
+            "เหตุผลของการดำเนินอยู่ขององค์กรในปัจจุบัน",
+            "แผนการดำเนินงานรายวันของบุคลากรที่ปฏิบัติงานภายในองค์กร",
+            "การกำหนดลำดับชั้นในการตัดสินใจ    "
         ],
         answer: 2,
-        explanation: "การสื่อสารและร่วมมือกันช่วยให้สามารถแก้ไขปัญหาได้อย่างเหมาะสม"
+        explanation: "ภารกิจ คือ การระบุถึงเหตุผลของการดำเนินการขององค์กรหรือบริษัทที่มีความชัดเจนในการปฏิบัติงาน"
     },
     {
+        topic: "สมรรถนะที่จำเป็นในการทำงาน",
         question: "ข้อใดเป็นการสื่อสารที่มีประสิทธิภาพ",
         options: [
             "ใช้ถ้อยคำที่สุภาพและชัดเจน",
@@ -35,9 +40,10 @@ const questionBank = [
             "ไม่รับฟังความคิดเห็นของผู้อื่น"
         ],
         answer: 0,
-        explanation: "การใช้ถ้อยคำสุภาพและชัดเจนช่วยลดความเข้าใจผิดในการสื่อสาร"
+        explanation: "การใช้ถ้อยคำที่สุภาพและชัดเจนช่วยให้ผู้ฟังเข้าใจตรงกันและลดความเข้าใจผิดในการทำงาน"
     },
     {
+        topic: "สมรรถนะที่จำเป็นในการทำงาน",
         question: "ร้านค้าแห่งหนึ่งขายสินค้าในราคา 250 บาท ลดราคา 20% จะเหลือราคากี่บาท",
         options: [
             "180 บาท",
@@ -46,9 +52,10 @@ const questionBank = [
             "220 บาท"
         ],
         answer: 2,
-        explanation: "ส่วนลด 50 บาท ดังนั้นราคาสุทธิเท่ากับ 200 บาท"
+        explanation: "ลด 20% ของ 250 บาท เท่ากับ 50 บาท ดังนั้นเหลือราคา 250 - 50 = 200 บาท"
     },
     {
+        topic: "สมรรถนะที่จำเป็นในการทำงาน",
         question: "ถ้าทำงานได้ 8 ชิ้นในเวลา 2 ชั่วโมง อัตราการทำงานเฉลี่ยต่อชั่วโมงเท่ากับเท่าใด",
         options: [
             "2 ชิ้น",
@@ -57,9 +64,10 @@ const questionBank = [
             "8 ชิ้น"
         ],
         answer: 1,
-        explanation: "8 หาร 2 เท่ากับ 4 ชิ้นต่อชั่วโมง"
+        explanation: "อัตราการทำงานเฉลี่ย = 8 ชิ้น ÷ 2 ชั่วโมง = 4 ชิ้นต่อชั่วโมง"
     },
     {
+        topic: "สมรรถนะที่จำเป็นในการทำงาน",
         question: "ข้อใดเป็นการปฏิบัติเพื่อความปลอดภัยในการทำงาน",
         options: [
             "ใช้อุปกรณ์โดยไม่ตรวจสอบ",
@@ -71,6 +79,7 @@ const questionBank = [
         explanation: "การใช้อุปกรณ์ป้องกันที่เหมาะสมช่วยลดความเสี่ยงจากการทำงาน"
     },
     {
+        topic: "สมรรถนะที่จำเป็นในการทำงาน",
         question: "เมื่อได้รับมอบหมายงานที่ไม่เข้าใจ ควรทำอย่างไร",
         options: [
             "คาดเดาและทำงานทันที",
@@ -82,6 +91,7 @@ const questionBank = [
         explanation: "การสอบถามช่วยให้เข้าใจเป้าหมายและขั้นตอนการทำงานได้ถูกต้อง"
     },
     {
+        topic: "สมรรถนะที่จำเป็นในการทำงาน",
         question: "ข้อใดเป็นการใช้ทรัพยากรอย่างคุ้มค่า",
         options: [
             "เปิดไฟทิ้งไว้ตลอดเวลา",
@@ -93,6 +103,7 @@ const questionBank = [
         explanation: "การใช้ทรัพยากรอย่างเหมาะสมช่วยลดค่าใช้จ่ายและลดของเสีย"
     },
     {
+        topic: "สมรรถนะที่จำเป็นในการทำงาน",
         question: "หากมีรายรับ 5,000 บาท และรายจ่าย 3,750 บาท จะเหลือเงินเท่าใด",
         options: [
             "1,000 บาท",
@@ -104,6 +115,7 @@ const questionBank = [
         explanation: "เงินคงเหลือเท่ากับ 5,000 - 3,750 = 1,250 บาท"
     },
     {
+        topic: "สมรรถนะที่จำเป็นในการทำงาน",
         question: "ข้อใดเป็นแนวทางที่เหมาะสมเมื่อพบข้อผิดพลาดในผลงาน",
         options: [
             "ปกปิดข้อผิดพลาด",
@@ -129,7 +141,11 @@ function shuffleArray(arr) {
 }
 
 function buildShuffledQuestions() {
-    return shuffleArray(questionBank.map((q, id) => id)).map(id => {
+    // เลือกเฉพาะข้อสอบของหัวข้อที่ผู้สอบเลือก
+    const ids = questionBank.map((q, id) => id).filter(id =>
+        currentTopic === "__all__" || questionBank[id].topic === currentTopic);
+
+    return shuffleArray(ids).map(id => {
         const q = questionBank[id];
         const order = shuffleArray(q.options.map((o, i) => i)); // order[ตำแหน่งใหม่] = ตำแหน่งเดิม
         return {
@@ -278,7 +294,7 @@ function showPage(pageId) {
 
     // ต้องอ่านคำชี้แจงและเริ่มสอบก่อน
     if (pageId === "examPage" && !examStarted) {
-        showNotice("กรุณาอ่านคำชี้แจงก่อนเริ่มทำข้อสอบ");
+        showNotice("กรุณาเลือกหัวข้อก่อนเริ่มทำข้อสอบ");
         pageId = "instructionPage";
     }
 
@@ -545,7 +561,7 @@ function goHome() {
 // เริ่มต้นการสอบ
 // ========================================
 
-function startExam() {
+function startExam(topic) {
 
     if (!candidate) {
         showNotice("กรุณาลงทะเบียนก่อนเข้าสอบ");
@@ -556,6 +572,10 @@ function startExam() {
     if (examStarted) {
         return;
     }
+    if (!topic) return;
+currentTopic = topic;
+document.getElementById("examTopic").textContent =
+    "หัวข้อ: " + (topic === "__all__" ? "ทุกหัวข้อ" : topic);
 
     examStarted = true;
     document.body.classList.add("exam-locked");
@@ -1199,9 +1219,172 @@ document.addEventListener("visibilitychange", () => {
 });
 window.addEventListener("blur", reportAway);
 window.addEventListener("focus", reportBack);
-window.addEventListener("beforeunload", e => {
-    if (examStarted && !examFinished) { reportAway(); e.preventDefault(); e.returnValue = ""; }
+window.addEventListener("beforeunload", () => {
+    if (examStarted && !examFinished) { reportAway(); }
 });
 
+document.addEventListener("keydown", e => {
+    const isReload = e.key === "F5" ||
+        ((e.ctrlKey || e.metaKey) && e.code === "KeyR");
+    if (isReload && examStarted && !examFinished) {
+        e.preventDefault();
+        showNotice("ไม่สามารถรีเฟรชหน้าได้ระหว่างทำข้อสอบ");
+    }
+});
+let currentTopic = "";
+
+function setupTopics() {
+    const list = document.getElementById("topicList");
+    list.innerHTML = "";
+
+    const topics = [...new Set(questionBank.map(q => q.topic))];
+    const items = topics.map(t => ({
+        value: t,
+        label: t,
+        icon: "📘",
+        count: questionBank.filter(q => q.topic === t).length,
+        all: false
+    }));
+    items.push({
+        value: "__all__",
+        label: "ทุกหัวข้อ",
+        icon: "🎯",
+        count: questionBank.length,
+        all: true
+    });
+
+    items.forEach(item => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "topic-card" + (item.all ? " topic-all" : "");
+        btn.innerHTML = `
+            <span class="topic-icon">${item.icon}</span>
+            <span class="topic-name">${escapeHTML(item.label)}</span>
+            <span class="topic-meta">
+                <span>📝 ${item.count} ข้อ</span>
+                <span>⏱ ${EXAM_MINUTES} นาที</span>
+            </span>
+            <span class="topic-go">เริ่มสอบหัวข้อนี้ →</span>
+        `;
+        btn.addEventListener("click", () => {
+            showDialog({
+                title: "เริ่มทำข้อสอบ",
+                message: `หัวข้อ: ${item.label}\nเมื่อเริ่มแล้วจะจับเวลาทันที`,
+                confirmText: "เริ่มสอบ",
+                cancelText: "ยกเลิก",
+                onConfirm: () => startExam(item.value)
+            });
+        });
+        list.appendChild(btn);
+    });
+}
+
+// ========================================
+// ธีมสี (เลือกสีที่สบายตา)
+// ========================================
+
+const THEME_KEY = "vnetTheme";
+
+const THEMES = [
+    { id: "classic", name: "แดง-เหลือง (เดิม)", color: "#b3121f" },
+    { id: "sage",    name: "เขียวเซจ",          color: "#2e7d5b" },
+    { id: "sky",     name: "ฟ้าอ่อน",           color: "#2a66a8" },
+    { id: "paper",   name: "โทนกระดาษ ถนอมสายตา", color: "#d9a441" }
+];
+
+// อีโมจิลอยพื้นหลัง (แต่ละธีมใช้ชุดที่เข้ากับสี)
+const FLOATER_SETS = {
+    classic: ["📚", "✏️", "📝", "🎓", "⭐", "💡"],
+    sage:    ["🌿", "🍃", "🌱", "📗", "🌳", "🦋"],
+    sky:     ["☁️", "💧", "📘", "🕊️", "✨", "🌊"],
+    paper:   ["📜", "✒️", "☕", "🕯️", "📖", "🍂"]
+};
+
+// ตำแหน่ง [ซ้าย%, บน%] เน้นริมซ้าย-ขวา เพราะตรงกลางเป็นเนื้อหา
+const FLOATER_SPOTS = [
+    [3, 12], [92, 8], [7, 38], [90, 30], [2, 62], [94, 55],
+    [8, 84], [88, 80], [20, 92], [75, 90], [14, 22], [84, 18]
+];
+
+function buildFloaters(themeId) {
+
+    const box = document.getElementById("floaters");
+
+    if (!box) return;
+
+    const set = FLOATER_SETS[themeId] || FLOATER_SETS.classic;
+
+    box.innerHTML = "";
+
+    FLOATER_SPOTS.forEach((spot, i) => {
+
+        const el = document.createElement("span");
+
+        el.className = "floater";
+        el.textContent = set[i % set.length];
+        el.style.left = spot[0] + "%";
+        el.style.top = spot[1] + "%";
+        el.style.fontSize = (26 + (i * 7) % 20) + "px";
+        el.style.animationDuration = (8 + (i * 3) % 7) + "s";
+        el.style.animationDelay = "-" + ((i * 2.3) % 9).toFixed(1) + "s";
+
+        box.appendChild(el);
+
+    });
+
+}
+
+function applyTheme(id) {
+
+    if (!THEMES.some(t => t.id === id)) id = "classic";
+
+    document.documentElement.setAttribute("data-theme", id);
+
+    try {
+        localStorage.setItem(THEME_KEY, id);
+    } catch (e) {}
+
+    buildFloaters(id);
+
+    document.querySelectorAll(".theme-dot").forEach(dot => {
+        dot.classList.toggle("active", dot.dataset.theme === id);
+    });
+
+}
+
+function setupThemePicker() {
+
+    const picker = document.getElementById("themePicker");
+
+    THEMES.forEach(theme => {
+
+        const dot = document.createElement("button");
+
+        dot.type = "button";
+        dot.className = "theme-dot";
+        dot.dataset.theme = theme.id;
+        dot.style.background = theme.color;
+        dot.title = "ธีม: " + theme.name;
+        dot.setAttribute("aria-label", "เปลี่ยนเป็นธีม " + theme.name);
+
+        dot.addEventListener("click", () => applyTheme(theme.id));
+
+        picker.appendChild(dot);
+
+    });
+
+    let saved = "classic";
+
+    try {
+        saved = localStorage.getItem(THEME_KEY) || "classic";
+    } catch (e) {}
+
+    applyTheme(saved);
+
+}
+
+setupThemePicker();
+
+setupTopics();
 restoreCandidate();
 flushPending();

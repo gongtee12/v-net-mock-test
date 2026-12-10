@@ -5,8 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ระบบจำลองการสอบ V-NET</title>
     <link rel="stylesheet" href="style.css">
+    <script>
+        // โหลดธีมที่เคยเลือกไว้ก่อนวาดหน้า เพื่อไม่ให้สีกระพริบ
+        try {
+            var savedTheme = localStorage.getItem("vnetTheme");
+            if (savedTheme) document.documentElement.setAttribute("data-theme", savedTheme);
+        } catch (e) {}
+    </script>
 </head>
 <body>
+
+<!-- อีโมจิลอยเป็นพื้นหลัง -->
+<div id="floaters" class="floaters" aria-hidden="true"></div>
 
 <header class="header">
     <div class="brand">
@@ -18,6 +28,7 @@
     </div>
 
     <div class="header-right">
+        <div class="theme-picker" id="themePicker" aria-label="เลือกธีมสี"></div>
         <span id="userStatus">ยังไม่ได้เข้าสู่ระบบ</span>
 
         <button id="logoutBtn" class="logout-btn" onclick="logout()" hidden>ออกจากระบบ</button>
@@ -28,7 +39,7 @@
 <nav class="navbar">
     <button class="nav-link active" data-page="homePage">หน้าแรก</button>
     <button class="nav-link" data-page="registerPage">ลงทะเบียนเข้าสอบ</button>
-    <button class="nav-link" data-page="instructionPage">คำชี้แจง</button>
+    <button class="nav-link" data-page="instructionPage">เลือกหัวข้อ</button>
     <button class="nav-link" data-page="examPage">ทำข้อสอบ</button>
     <button class="nav-link" data-page="resultPage">ผลสอบ</button>
     <button class="nav-link" data-page="reviewPage">ตรวจเฉลย</button>
@@ -210,51 +221,18 @@
     <!-- หน้าคำชี้แจง -->
     <section id="instructionPage" class="page">
 
-        <div class="section-heading">
-            <span class="tag">EXAMINATION GUIDE</span>
-            <h1>คำชี้แจงการสอบ</h1>
-            <p>กรุณาอ่านรายละเอียดก่อนเริ่มทำแบบทดสอบ</p>
-        </div>
+    <div class="section-heading">
+        <span class="tag">SELECT TOPIC</span>
+        <h1>เลือกหัวข้อที่จะสอบ</h1>
+        <p>เลือก 1 หัวข้อ ระบบจะเริ่มจับเวลาเมื่อกดยืนยัน</p>
+    </div>
 
-        <div class="instruction-box">
+    <div class="instruction-box">
+        <div id="candidateInfo" class="candidate-info"></div>
+        <div id="topicList" class="topic-list"></div>
+    </div>
 
-            <div id="candidateInfo" class="candidate-info"></div>
-
-            <h3>ข้อปฏิบัติในการทำแบบทดสอบ</h3>
-
-            <ol>
-                <li>แบบทดสอบมีจำนวนทั้งหมด 10 ข้อ</li>
-                <li>กำหนดเวลาทำแบบทดสอบ 30 นาที</li>
-                <li>ข้อสอบแต่ละข้อมีตัวเลือก 4 ตัวเลือก</li>
-                <li>เลือกคำตอบที่ถูกต้องที่สุดเพียงข้อเดียว</li>
-                <li>สามารถย้อนกลับไปแก้ไขคำตอบได้ก่อนส่งข้อสอบ</li>
-                <li>เมื่อหมดเวลาระบบจะส่งคำตอบโดยอัตโนมัติ</li>
-                <li>ตรวจสอบคำตอบให้เรียบร้อยก่อนส่งข้อสอบ</li>
-            </ol>
-
-            <div class="exam-details">
-                <div>
-                    <span>จำนวนข้อสอบ</span>
-                    <strong>10 ข้อ</strong>
-                </div>
-
-                <div>
-                    <span>เวลาทำข้อสอบ</span>
-                    <strong>30 นาที</strong>
-                </div>
-
-                <div>
-                    <span>คะแนนเต็ม</span>
-                    <strong>10 คะแนน</strong>
-                </div>
-            </div>
-
-            <button class="primary-btn full-btn" onclick="startExam()">
-                เริ่มทำแบบทดสอบ →
-            </button>
-
-        </div>
-    </section>
+</section>
 
 
     <!-- หน้าทำข้อสอบ -->
@@ -264,6 +242,7 @@
             <div>
                 <span class="tag">V-NET MOCK EXAM</span>
                 <h2>แบบทดสอบจำลอง</h2>
+                <p id="examTopic" class="exam-topic"></p>
             </div>
 
             <div class="timer-box">
