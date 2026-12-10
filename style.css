@@ -1287,3 +1287,35 @@ footer {
         animation: none;
     }
 }
+    
+    /* ===== จัดวางกล่องข้อมูลผู้เข้าสอบฝั่งขวาในหน้าลงทะเบียน ===== */
+
+.register-layout {
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    gap: 24px;
+    align-items: start;
+}
+
+.register-layout .register-card {
+    max-width: none;
+}
+
+.preview-box {
+    position: sticky;
+    top: 24px;
+    margin-bottom: 0;
+    border: 1px solid var(--border);
+    line-height: 1.9;
+}
+
+@media (max-width: 850px) {
+    .register-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .preview-box {
+        position: static;
+    }
+
+}
