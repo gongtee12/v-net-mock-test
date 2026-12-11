@@ -1318,9 +1318,23 @@ footer {
     .preview-box {
         position: static;
     }
-    #questionText,
+}   /* ← เติมวงเล็บปิดตรงนี้ */
+
+#questionText,
 .review-item h3 {
     white-space: pre-line;
 }
 
+.passage-box {
+    border: 2px solid var(--text-2);
+    border-radius: 4px;
+    padding: 16px 20px;
+    margin-bottom: 22px;
+    font-size: 15px;
+    line-height: 1.9;
+    white-space: pre-line;
+}
+
+.passage-box[hidden] {
+    display: none;
 }

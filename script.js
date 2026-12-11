@@ -654,6 +654,98 @@ const questionBank = [
     answer: 1,
     explanation: "พนักงานตอบว่า 'Your food will be delivered...'ซึ่งตรงกับคำขออาหารมาส่งที่ห้อง (room service)"
     },
+    {
+    topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    question: "Situation : At the doctor's office\n\nDoctor: What seems to be the problem?\nPatient:_______________\nDoctor: I see I'll prescribe you some medicine.",
+    options: [
+        "You look sick today",
+        "I've been coughing and feel tired.",
+        "Thank you  for your help.",
+        "Take this twice a day.",
+        "I'm feeling much better now."
+    ],
+    answer: 1,
+    explanation: "เมื่อแพทย์ถามถึงปัญหาสุขภาพ คนไข้ควรตอบด้วยอาการที่เป็นอยู่ เช่น ไอ เหนื่อย"
+    },
+    {
+    topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    question: "Situation : Giving and responding to advice\n\nFriend: You don't look well. Are you okay?\nYou: I have a sore throat and fell weak\nFriend:______________\nYou:Okay,I'll go tomorrow",
+    options: [
+        "I have some medicine",
+        "You should see a doctor",
+        "How Long have you been sick?",
+        "Do you have any allergies?",
+        "You don't look tired"
+    ],
+    answer: 1,
+    explanation: "หลักจากได้ยินว่าเพื่อนมีอาการเจ็บคอและอ่อนแรง คำแนนนำที่เหมาะคือ 'You Should see a doctor'"
+    },
+    {
+    topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    question: "Situation : At a Clothes Shop\n\nCustomer: Excuse me.__________________\nAssistant: Yes, of course. The changing room is at the back.",
+    options: [
+        "Can I try this on?",
+        "Do you have this in blue?",
+        "How much is this?",
+        "Do you take credit cards?",
+        "Is it on sale?"
+    ],
+    answer: 0,
+    explanation: "ลูกค้าเริ่มต้นการสนทนา และผู้ช่วยร้านตอบว่า'ห้องลองเสื้ออยู่ด้านหลัง' จึงแสดงว่า ลูกค้าน่าจะถามเรื่องการลองสินค้า"
+    },
+    {
+    topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    question: "Situation : Asking for directions\n\nA: Excuse me. Can you tell me how to get to the train station?\nB: Sure.______________",
+    options: [
+        "It's next to the bank",
+        "Turn left at the corner, then go straight.",
+        "You can tale a taxi from the main road.",
+        "The train station is closed today",
+        "I don't know where it is"
+    ],
+    answer: 1,
+    explanation: "คำตอบที่เหมาะสมคือ การบอกเส้นทางที่มีการระบุทิศทางอย่างชัดเจน"
+    },
+    {
+    topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    passage: "Conversation: For items 55-56\n\nTom: Hey Sarah, have you seen the new Marvel movie yet?\nSarah: Not yet! ...\nTom: Oh no! ...",    question: "What is the main idea of the conversation?",
+    options: [
+        "They are discussing a school project.",
+        "They are talking about booking a hotel.",
+        "They are discussing a movie.",
+        "They are planning a vacation.",
+        "They are talking about a concert."
+    ],
+    answer: 2,
+    explanation: "..."
+    },
+    {
+    topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    passage:"้When did Tom watch the movie?",
+    options: [
+        "Last night",
+        "Yesterday",
+        "Tomorrow",
+        "Last week",
+        "Next time"
+    ],
+    answer: 1,
+    explanation: "Tom พูกว่า yesterday ซึ่งระบุเวลาที่ดูหนังอย่างชัดเจนว่าเมื่อวานนี้"
+    },
+    {
+    topic: "องค์ประกอบที่ 8 สมรรถนะเทคโนโลยีดิจิทัล (Digital Literacy) จำนวน 70 ข้อ แบบปรนัย 5 ตัวเลือก",
+    passage:"หน่วยความจำ ROM (Read-Only Memory)ในปัจจุบันถูกพฒนาให้มีความสามารถที่เพิ่มขึ้นอย่างไร",
+    options: [
+        "เก็บข้อมูลได้ถาวรแม้ไฟดับ และสามารถแก้ไขข่อมูลได้ด้วยโปรแกรมพิเศษ",
+        "เก็บข้อมูลได้เฉพาะเมื่อมีกระแสไฟฟ้า มีความเร็วสูง และใช้เป็นพื้นที่ทำงานชั่วคราว",
+        "เก็บข้อมูลได้ถาวรแม้ไฟดับ และใช้เก็บโปรแกรม BIOS",
+        "เก็บข้อมูลได้เฉพาะเมื่อมีกระแสไฟฟ้า แต่ไม่สามารถแก้ไขข้อมูลได้",
+        "เก็บข้อมูลได้ถาวร มีความเร็วช้า และราคาถูกกว่าหน่วยความจำหลัก"
+    ],
+    answer: 1,
+    explanation: "RAM (Random Access Memory) เป็นหน่วยความจำที่จะเก็บข้อมูลไว้ได้เฉพาะเมื่อมีกระแสไฟฟ้ามาหล่อเลี่ยง หากแิดเครื่องหรือไฟดับ ข้อมูลที่เก็บอยู่ภายใน RAM จะสูญหายไปหมด แต่เป็นหน่วยความจำที่มีความเร็วในการอ่านและเขียนข้อมูลสูงมาก จึงเหมาะที่จะนำไปใช้เป็นพื้นที่ทำงานชั่วคราวของระบบ"
+    },
+    
 ];
 
 // ข้อสอบที่ใช้จริงในแต่ละรอบ (สุ่มลำดับข้อและลำดับตัวเลือก ใหม่ทุกครั้งที่เริ่มสอบ)
@@ -677,12 +769,13 @@ function buildShuffledQuestions() {
         const q = questionBank[id];
         const order = shuffleArray(q.options.map((o, i) => i)); // order[ตำแหน่งใหม่] = ตำแหน่งเดิม
         return {
-            id,
-            order,
-            question: q.question,
-            options: order.map(i => q.options[i]),
-            answer: order.indexOf(q.answer),
-            explanation: q.explanation
+        id,
+        order,
+        passage: q.passage || "",
+        question: q.question,
+        options: order.map(i => q.options[i]),
+        answer: order.indexOf(q.answer),
+        explanation: q.explanation
         };
     });
 }
@@ -1153,9 +1246,16 @@ function renderQuestion() {
     document.getElementById("questionNumber").textContent =
         `ข้อที่ ${currentQuestion + 1} จาก ${questions.length}`;
 
-    const qEl = document.getElementById("questionText");
-qEl.textContent = question.question;
-qEl.style.whiteSpace = "pre-line";
+        const qEl = document.getElementById("questionText");
+    qEl.textContent = question.question;
+    qEl.style.whiteSpace = "pre-line";
+
+    const passageEl = document.getElementById("questionPassage");
+    passageEl.textContent = question.passage || "";
+    passageEl.style.cssText =
+        "border:2px solid var(--text-2);border-radius:4px;padding:16px 20px;" +
+        "margin-bottom:22px;line-height:1.9;white-space:pre-line;";
+    passageEl.style.display = question.passage ? "block" : "none";
 
     const optionsArea =
         document.getElementById("optionsArea");
@@ -1200,7 +1300,7 @@ qEl.style.whiteSpace = "pre-line";
         const text = document.createElement("span");
 
         text.textContent =
-            `${String.fromCharCode(65 + index)}. ${option}`;
+            `${index + 1}. ${option}`;
 
         label.appendChild(radio);
 
@@ -1558,8 +1658,7 @@ function showReview() {
         userText.textContent =
             userAnswer === null
                 ? "คำตอบของคุณ: ไม่ได้ตอบ"
-                : `คำตอบของคุณ: ${String.fromCharCode(65 + userAnswer)}. ${question.options[userAnswer]}`;
-
+                : `คำตอบของคุณ: ${userAnswer + 1}. ${question.options[userAnswer]}`;
         userText.className =
             isCorrect ? "correct-answer" : "wrong-answer";
 
@@ -1568,7 +1667,7 @@ function showReview() {
         correctText.className = "correct-answer";
 
         correctText.textContent =
-            `คำตอบที่ถูกต้อง: ${String.fromCharCode(65 + correctAnswer)}. ${question.options[correctAnswer]}`;
+            `คำตอบที่ถูกต้อง: ${correctAnswer + 1}. ${question.options[correctAnswer]}`;
 
         const explanation = document.createElement("p");
 
@@ -1757,11 +1856,15 @@ let currentTopic = "";
 const TOPIC_INFO = {
     "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก": {
         label: "องค์ประกอบที่ 1-6 สมรรถนะที่จำเป็นในการทำงาน",
-        icon: "📘"
+        icon: "📕"
     },
-    "สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency) 32 ข้อ แบบ ปรนัย 5 ตัวเลือก": {
-    label: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)": {
+    label: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ (CEFR)",
     icon: "📗"
+    },
+    "องค์ประกอบที่ 8 สมรรถนะเทคโนโลยีดิจิทัล (Digital Literacy) จำนวน 70 ข้อ แบบปรนัย 5 ตัวเลือก": {
+    label: "องค์ประกอบที่ 8 สมรรถนะเทคโนโลยีดิจิทัล (Digital Literacy)",
+    icon: "📘"
     },
 };
 
@@ -1780,7 +1883,7 @@ function setupTopics() {
     items.push({
         value: "__all__",
         label: "ทุกหัวข้อ",
-        icon: "🎯",
+        icon: "📚",
         count: questionBank.length,
         all: true
     });
