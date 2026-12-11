@@ -602,6 +602,58 @@ const questionBank = [
         answer: 0,
         explanation: "การคิดเชิงองค์รวมนำไปสู่การแก้ปัญหาที่ยั่งยืนโดยการมุ่งเน้นการค้นหาสาเหตุเหง้าของปัญหา แทนที่จะแก้ไขที่อาการ การตรวจสอบคุณภาพอะไหล่หรือกระบวนการติดตั้งเป็นการหาสาเหตุรากเหง้า"
     },
+    {
+    topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    question: "Situation: Ending a Business Call Politely\n\nClient: Thank you for your help today.\nRepresentative: ______________\nClient: I'll be in touch again soon.",
+    options: [
+        "What do you think about this idea?",
+        "I'll check the calendar.",
+        "You're welcome. Have a good day!",
+        "Let's begin the meeting.",
+        "Can we reschedule?"
+    ],
+    answer: 2,
+    explanation: "เป็นการตอบกลับอย่างสุภาพและเหมาะสมเมื่อจบบทสนทนา"
+    },
+    {
+    topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    question: "Situation : Paying the Bill\n\nWaiter: Here's your bill.\nCustomer: I'll pay by card.\nWaiter: ____________________",
+    options: [
+        "Would you like a receipt?",
+        "What time will you leave?",
+        "What can I get you today?",
+        "Would you like anything to eat?",
+        "Are you ready to order?"
+    ],
+    answer: 0,
+    explanation: "เป็นคำถามที่เหมาะสมเมื่อลูกค้าชำระเงินเรียบร้อยแล้ว"
+    },
+    {
+    topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    question: "Situation : Greeting Someone\n\nAnna: Hello, nice to meet you._________________\nJohn: Nice to meet you too. I'm from sydney.",
+    options: [
+        "What's your name?",
+        "Where are you from?",
+        "Are you Buddhist?",
+        "How are you doing?",
+        "Let me introduce myself."
+    ],
+    answer: 1,
+    explanation: "เป็นคำถามที่เหมาะสมในสถานการณ์การถามข้อมูลส่วนตัว"
+    },
+    {
+    topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    question: "Situation : In a hotel room\n\nGuest:Hello.______________\nReceptionnist: Of cuorse. Your food will be delivered in 30 minutes.",
+    options: [
+        "I'd like to order a taxi",
+        "Can i order some food to my room?",
+        "Is breakfast included?",
+        "Can i have my key, please?",
+        "What time is check-out?"
+    ],
+    answer: 1,
+    explanation: "พนักงานตอบว่า 'Your food will be delivered...'ซึ่งตรงกับคำขออาหารมาส่งที่ห้อง (room service)"
+    },
 ];
 
 // ข้อสอบที่ใช้จริงในแต่ละรอบ (สุ่มลำดับข้อและลำดับตัวเลือก ใหม่ทุกครั้งที่เริ่มสอบ)
@@ -1043,9 +1095,7 @@ function startExam(topic) {
     if (!topic) return;
 currentTopic = topic;
 document.getElementById("examTopic").textContent =
-    "องค์ประกอบที่ 1-6: " + (topic === "1-46" ? "องค์ประกอบที่ 1-6" : topic);
-    "องค์ประกอบที่ 7: " + (topic === "47-78" ? "องค์ประกอบที่ 7" : topic);
-    "หัวข้อ: " + (topic === "__all__" ? "ทุกหัวข้อ" : topic);
+    "หัวข้อ: " + (topic === "__all__" ? "ทุกหัวข้อ" : ((TOPIC_INFO[topic] || {}).label || topic));
 
     examStarted = true;
     document.body.classList.add("exam-locked");
@@ -1103,8 +1153,9 @@ function renderQuestion() {
     document.getElementById("questionNumber").textContent =
         `ข้อที่ ${currentQuestion + 1} จาก ${questions.length}`;
 
-    document.getElementById("questionText").textContent =
-        question.question;
+    const qEl = document.getElementById("questionText");
+qEl.textContent = question.question;
+qEl.style.whiteSpace = "pre-line";
 
     const optionsArea =
         document.getElementById("optionsArea");
@@ -1703,18 +1754,29 @@ document.addEventListener("keydown", e => {
 });
 let currentTopic = "";
 
+const TOPIC_INFO = {
+    "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก": {
+        label: "องค์ประกอบที่ 1-6 สมรรถนะที่จำเป็นในการทำงาน",
+        icon: "📘"
+    },
+    "สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency) 32 ข้อ แบบ ปรนัย 5 ตัวเลือก": {
+    label: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    icon: "📗"
+    },
+};
+
 function setupTopics() {
     const list = document.getElementById("topicList");
     list.innerHTML = "";
 
     const topics = [...new Set(questionBank.map(q => q.topic))];
     const items = topics.map(t => ({
-        value: t,
-        label: "องค์ประกอบที่ 1-6 สมรรถนะที่จำเป็นในการทำงาน จำนวน 46 ข้อ",
-        icon: "📘",
-        count: questionBank.filter(q => q.topic === t).length,
-        all: false
-    }));
+    value: t,
+    label: (TOPIC_INFO[t] || {}).label || t,
+    icon: (TOPIC_INFO[t] || {}).icon || "📘",
+    count: questionBank.filter(q => q.topic === t).length,
+    all: false
+}));
     items.push({
         value: "__all__",
         label: "ทุกหัวข้อ",
