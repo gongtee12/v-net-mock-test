@@ -45,7 +45,7 @@ const questionBank = [
     },
     {
         topic: "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
-        question: "ข้อใดต่อไปนี้ไม่ใช่ความสำคัญของการมีข้อปฏิบัตติและกฏระเบียบภายในองค์กร",
+        question: "ข้อใดต่อไปนี้<b>ไม่ใช่</b>ความสำคัญของการมีข้อปฏิบัตติและกฏระเบียบภายในองค์กร",
         options: [
             "สร้างความเป็นระเบียบและลดความไม่แน่นอนที่อาจจะเกิดขึ้น",
             "ส่งเสริมความเสมอภาคและความเป็นธรรมในการปฏิบัติงาน",
@@ -84,7 +84,7 @@ const questionBank = [
     },
     {
         topic: "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
-        question: "สถานการณ์ : องค์กรใหญ่แห่งหนึ่งในประเทศไทยมีเป้าหมาย 'ลดต้นทุนการผลิตลง 20% ภายในปี พ.ศ. 2569 จากข้อความข้างต้นจัดอยู่ในส่วนใดของการวางแผนเชิงกลยุทธ์ขององค์กร'",
+        question: "<b>สถานการณ์</b> : องค์กรใหญ่แห่งหนึ่งในประเทศไทยมีเป้าหมาย 'ลดต้นทุนการผลิตลง 20% ภายในปี พ.ศ. 2569 จากข้อความข้างต้นจัดอยู่ในส่วนใดของการวางแผนเชิงกลยุทธ์ขององค์กร'",
         options: [
             "เป้าหมาย",
             "ภารกิจ",
@@ -110,7 +110,7 @@ const questionBank = [
     },
     {
         topic: "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
-        question: "สถานการณ์ : นาย ก. ซึ่งเป็นพนักงานขาย ได้รับคำสั่งให้ปิดยอดขายให้ได้ตามเป้าหมายที่องค์กรกำหนดไว้ การที่นาย ก. พยายามขายสินค้าเพื่อให้บรรลุเป้าหมายที่ได้รับมอบหมาย จัดเป็นบริบทใดในการปฏิบัติงาน",
+        question: "<b>สถานการณ์</b> : นาย ก. ซึ่งเป็นพนักงานขาย ได้รับคำสั่งให้ปิดยอดขายให้ได้ตามเป้าหมายที่องค์กรกำหนดไว้ การที่นาย ก. พยายามขายสินค้าเพื่อให้บรรลุเป้าหมายที่ได้รับมอบหมาย จัดเป็นบริบทใดในการปฏิบัติงาน",
         options: [
             "บทบาท",
             "หน้าที่",
@@ -188,7 +188,7 @@ const questionBank = [
     },
     {
          topic: "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
-        question: "สถานการณ์ : นาย ก. เป็นหัวหน้าทีมและต้องการให้สมาชิกในทีมททำงานร่วมกันได้อย่างราบรื่นและมีประสิทธิภาพตามหลักการจัดการองค์กกร ในฐานะหัวหน้าทีม นาย ก. ควรเน้นย้ำสมาชิกในทีมในเรื่องใดมากที่สุด",
+        question: "<b>สถานการณ์</b> : นาย ก. เป็นหัวหน้าทีมและต้องการให้สมาชิกในทีมททำงานร่วมกันได้อย่างราบรื่นและมีประสิทธิภาพตามหลักการจัดการองค์กกร ในฐานะหัวหน้าทีม นาย ก. ควรเน้นย้ำสมาชิกในทีมในเรื่องใดมากที่สุด",
         options: [
             "การส้รางแรงบันดาลใจให้บุคลากรคนอื่นๆในทีม",
             "การกำหนดบทลงโทษที่รุนแรงหากไม่ปฏิบัติตามข้อบังคับของทีม",
@@ -201,7 +201,7 @@ const questionBank = [
     },
     {
          topic: "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
-        question: "สถานการณ์ : หาก นาย ข. ได้รับมอบหมายให้คิดและจัดทำวิสัยทัศน์ให้กับองค์กรแห่งหนึ่งข้อใดคือแนวทางที่ไม่ควรปฏิบัติมากที่สุด",
+        question: "<b>สถานการณ์</b> : หาก นาย ข. ได้รับมอบหมายให้คิดและจัดทำวิสัยทัศน์ให้กับองค์กรแห่งหนึ่งข้อใดคือแนวทางที่ไม่ควรปฏิบัติมากที่สุด",
         options: [
             "ทำให้วิสัยทัศน์มีความท้าทายแต่สามารถเป็นจริงได้",
             "มุ่งเน้นไปที่การเติบโตและการเปลี่ยนแปลงในทางที่ดีมากยิ่งขึ้น",
@@ -253,7 +253,7 @@ const questionBank = [
     },
     {
          topic: "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
-        question: "สถานการณ์ : หากทีมของนางสาว G ได้รับมอบหมายให้ทำความสะอาดพื้นที่ปฏิบัติงาน แต่นางสาว G สังเกตว่าเพื่อนร่วมทีมกำลังทำความสะอาดบริเวณที่มีสิ่งสกปรกสะสมอยู่มาก นางสาว G ควรมีพฤติกรรมอย่างไรจึงจะแสดงถึงการเป็นสมาชิกที่ดีของทีม",
+        question: "<b>สถานการณ์</b> : หากทีมของนางสาว G ได้รับมอบหมายให้ทำความสะอาดพื้นที่ปฏิบัติงาน แต่นางสาว G สังเกตว่าเพื่อนร่วมทีมกำลังทำความสะอาดบริเวณที่มีสิ่งสกปรกสะสมอยู่มาก นางสาว G ควรมีพฤติกรรมอย่างไรจึงจะแสดงถึงการเป็นสมาชิกที่ดีของทีม",
         options: [
             "ปล่อยให้เพื่อนรับผิดชอบในส่วนของตนเอง",
             "บอกให้เพื่อนเปลี่ยนไปทำงานในส่วนอื่นที่ง่ายกว่า",
@@ -266,7 +266,7 @@ const questionBank = [
     },
     {
          topic: "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
-        question: "สถานการณ์ : หากผู้เรียนเป็นผู้ประสานงานระหว่างทีม A และ ทีม B และพบว่าทั้งสองทีมมีความเห็นไม่ตรงกันในรายละเอียดของโครงการ ผู้เรียนจะดำเนินการอย่างไรเพื่อสื่อสารและประสานงานแย่างมีประสิทธิภาพ",
+        question: "<b>สถานการณ์</b> : หากผู้เรียนเป็นผู้ประสานงานระหว่างทีม A และ ทีม B และพบว่าทั้งสองทีมมีความเห็นไม่ตรงกันในรายละเอียดของโครงการ ผู้เรียนจะดำเนินการอย่างไรเพื่อสื่อสารและประสานงานแย่างมีประสิทธิภาพ",
         options: [
             "ขอให้ทั้งสองฝ่ายยอมรับในความคิดเห็นของอีกฝ่ายเพื่อยุติควาดขัดแย้ง",
             "ขอให้ทั้งสองฝ่ายนำเสนอเหตุผลและข้อมูลที่สนับสนุนแนวคิดของตนเองอย่างเป็นกลาง",
@@ -292,7 +292,7 @@ const questionBank = [
     },
     {
          topic: "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
-        question: "สถานการณ์ : บริษัทประสบปัญหายอดขายลดลงไม่เป็นไปตามเป้าหมาย สมชายเป็นผู้จัดการฝ่ายขาย และต้องการให้พนักงานเกิดความกระตือรือร้นในการเพิ่มยอดขาย สมชายจะใช้การสื่อสาร เพื่อวัตถุประสงค์ใดจึงจะเหมาะสมที่สุด",
+        question: "<b>สถานการณ์</b> : บริษัทประสบปัญหายอดขายลดลงไม่เป็นไปตามเป้าหมาย สมชายเป็นผู้จัดการฝ่ายขาย และต้องการให้พนักงานเกิดความกระตือรือร้นในการเพิ่มยอดขาย สมชายจะใช้การสื่อสาร เพื่อวัตถุประสงค์ใดจึงจะเหมาะสมที่สุด",
         options: [
             "เพื่อให้ข้อมูล 'ตอนนี้บริษัทเราประสบปัญหายอดขายลดลง ทุกคนทราบข้อมูลหรือไม่ อย่างไร'",
             "เพื่อประสานงาน 'ตอนนี้บริษัทเราประสบปัญหายอดขายลดลง ขอให้ทุกคนหาข้อมูลจากฝ่ายต่าง ๆ แล้วนำมารายงาน'",
@@ -305,7 +305,7 @@ const questionBank = [
     },
     {
          topic: "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
-        question: "สถานการณ์ : เมื่อผู้บังคับบัญชาได้มอบหมายงานให้นาย A นาย A ควรดำเนินการต่อไปอย่างไร",
+        question: "<b>สถานการณ์</b> : เมื่อผู้บังคับบัญชาได้มอบหมายงานให้นาย A นาย A ควรดำเนินการต่อไปอย่างไร",
         options: [
             "ทำความเข้าใจจุดประสงค์ สอบถามขอบเขตของงาน สอบถามรายละเอียดเพิ่มเติม สรุปความเข้าใจ",
             "ทำความเข้าใจจุดประสงค์ สอบถามรายละเอียดเพิ่มเติม สอบถามขอบเขตของงาน สรุปความเข้าใจ",
@@ -318,7 +318,7 @@ const questionBank = [
     },
     {
          topic: "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
-        question: "สถานการณ์ : หากหัวหน้างานกำหนดว่า 'ให้นำสินค้าบรรจุ 30 ชิ้นลงกล่องและส่งภายในเวลา 15.00 น.' ควรวิเคราะห์ประเด็นในข้อใดเพื่อไม่ให้เกิดความผิดพลาด",
+        question: "<b>สถานการณ์</b> : หากหัวหน้างานกำหนดว่า 'ให้นำสินค้าบรรจุ 30 ชิ้นลงกล่องและส่งภายในเวลา 15.00 น.' ควรวิเคราะห์ประเด็นในข้อใดเพื่อไม่ให้เกิดความผิดพลาด",
         options: [
             "สีของกล่องควรมีสีอะไร",
             "จำนวนสินค้าและเวลาส่งมอบ",
@@ -331,7 +331,7 @@ const questionBank = [
     },
     {
          topic: "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
-        question: "สถานการณ์ : หากผู้เรียนเป็นหัวหน้าทีมและพบว่าลูกน้องในทีมคนหนึ่งทำงานผิดพลาดซ้ำ ๆ และ ส่งผลกระทบต่อคุณภาพของงานโดยรวม ในฐานะหัวหน้า ผู้เรียนควรเลือกวิธีการสื่อสารใด เพื่อแก้ไขปัญหาดังกล่าว",
+        question: "<b>สถานการณ์</b> : หากผู้เรียนเป็นหัวหน้าทีมและพบว่าลูกน้องในทีมคนหนึ่งทำงานผิดพลาดซ้ำ ๆ และ ส่งผลกระทบต่อคุณภาพของงานโดยรวม ในฐานะหัวหน้า ผู้เรียนควรเลือกวิธีการสื่อสารใด เพื่อแก้ไขปัญหาดังกล่าว",
         options: [
             "ประกาศเตือนเรื่องการทำงานผิดพลาดในที่ประชุมทีม เพื่อให้ทุกคนทราบและเป็นตัวอย่าง",
             "ส่งอีเมลเตือนโดยตรง โดยระบุข้อผิดพลาดและส่งสำเนาให้ผู้บริหารรับทราบ",
@@ -357,7 +357,7 @@ const questionBank = [
     },
     {
          topic: "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
-        question: "สถานการณ์ : นางสาว B เป็นผู้จัดการที่ต้องควบคุมงบประมาณอย่างเข้มงวด ในระหว่างการดำเนิน โครงการซึ่งพบว่า ราคาทรัพยากรวัสดุที่ต้องใช้พุ่งสูงขึ้นกว่าที่คาดการณ์ไว้ในแผนเดิมมาก หากโครงการ มีกำหนดส่งที่แน่นอน ควรใช้หลักการวางแผนใดเป็นอันดับแรก เพื่อแก้ไขปัญหาโดยยังคงบรรลุเป้าหมาย",
+        question: "<b>สถานการณ์</b> : นางสาว B เป็นผู้จัดการที่ต้องควบคุมงบประมาณอย่างเข้มงวด ในระหว่างการดำเนิน โครงการซึ่งพบว่า ราคาทรัพยากรวัสดุที่ต้องใช้พุ่งสูงขึ้นกว่าที่คาดการณ์ไว้ในแผนเดิมมาก หากโครงการ มีกำหนดส่งที่แน่นอน ควรใช้หลักการวางแผนใดเป็นอันดับแรก เพื่อแก้ไขปัญหาโดยยังคงบรรลุเป้าหมาย",
         options: [
             "ปฏิเสธงานด่วนที่เข้ามาทั้งหมด เพื่อให้มีเวลาในการหาวัสดุที่ราคาถูกลง",
             "สั่งซื้อวัสดุตามแผนเดิมและขออนุมัติงบประมาณเพิ่มเติมในภายหลัง",
@@ -370,7 +370,7 @@ const questionBank = [
     },
     {
          topic: "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
-        question: "สถานการณ์ : ร้านค้าแห่งหนึ่งวางแผนให้งานทดสอบระบบของร้านใช้เวลา 2 วัน แต่เมื่อเริ่มปฏิบัติงาน พบว่างานมีความซับซ้อนมากกว่าที่คาดไว้และจะใช้เวลาอย่างน้อย 5 วัน ในขณะที่กำหนดเปิดร้าน ยังคงเดิม ควรใช้หลักการความยืดหยุ่นและการปรับตัวอย่างไร",
+        question: "<b>สถานการณ์</b> : ร้านค้าแห่งหนึ่งวางแผนให้งานทดสอบระบบของร้านใช้เวลา 2 วัน แต่เมื่อเริ่มปฏิบัติงาน พบว่างานมีความซับซ้อนมากกว่าที่คาดไว้และจะใช้เวลาอย่างน้อย 5 วัน ในขณะที่กำหนดเปิดร้าน ยังคงเดิม ควรใช้หลักการความยืดหยุ่นและการปรับตัวอย่างไร",
         options: [
             "ทบทวนกิจกรรมที่เหลือในแผนทั้งหมด และปรับลดเวลาหรือขอบเขตงานที่ไม่สำคัญในขั้นตอนถัดไป",
             "ขอให้หัวหน้างานเพิ่มเวลาให้ 3 วันทันที",
@@ -383,7 +383,7 @@ const questionBank = [
     },
     {
          topic: "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
-        question: "สถานการณ์ : นางสาว D เป็นหัวหน้าทีมที่ต้องจัดงานสัมมนาขนาดเล็ก โดยต้องใช้ทรัพยากรบุคคล 3 คน 1) นาย A ผู้เชี่ยวชาญด้านการตลาด 2) นางสาว B ผู้มีประสบการณ์ด้านเนื้อหา และ 3) นาย C ผู้มีทักษะ ด้านการประสานงาน ตามหลักการจัดสรรทรัพยากร ข้อใดคือการมอบหมายงานที่แสดงถึงการใช้ ทรัพยากรบุคคลอย่างมีประสิทธิภาพสูงสุด",
+        question: "<b>สถานการณ์</b> : นางสาว D เป็นหัวหน้าทีมที่ต้องจัดงานสัมมนาขนาดเล็ก โดยต้องใช้ทรัพยากรบุคคล 3 คน 1) นาย A ผู้เชี่ยวชาญด้านการตลาด 2) นางสาว B ผู้มีประสบการณ์ด้านเนื้อหา และ 3) นาย C ผู้มีทักษะ ด้านการประสานงาน ตามหลักการจัดสรรทรัพยากร ข้อใดคือการมอบหมายงานที่แสดงถึงการใช้ ทรัพยากรบุคคลอย่างมีประสิทธิภาพสูงสุด",
         options: [
             "ให้นาย A รับผิดชอบการประชาสัมพันธ์ นางสาว B รับผิดชอบการติดต่อวิทยากร และนาย C รับผิดชอบการจัดการสถานที่",
             "ให้นาย A รับผิดชอบการติดต่อวิทยากร นางสาว B รับผิดชอบการประชาสัมพันธ์ และนาย C รับผิดชอบการจัดการสถานที่",
@@ -396,7 +396,7 @@ const questionBank = [
     },
     {
          topic: "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
-        question: "สถานการณ์ : ในแผนการดำเนินงาน (Action Plan) ของทีม “ผลิตเครื่องดื่มสมุนไพร” ผู้รับผิดชอบ (Responsible Person) คือ นาย ก. รับผิดชอบการค้นคว้าสูตร และ นางสาว ข. รับผิดชอบการจัดซื้อ วัตถุดิบ ในระหว่างการติดตามผลพบว่า วัตถุดิบที่ซื้อมาไม่ตรงตามสูตรที่กำหนด ในฐานะหัวหน้าทีม ควรดำเนินการตามหลักการตรวจสอบแผนอย่างไร",
+        question: "<b>สถานการณ์</b> : ในแผนการดำเนินงาน (Action Plan) ของทีม “ผลิตเครื่องดื่มสมุนไพร” ผู้รับผิดชอบ (Responsible Person) คือ นาย ก. รับผิดชอบการค้นคว้าสูตร และ นางสาว ข. รับผิดชอบการจัดซื้อ วัตถุดิบ ในระหว่างการติดตามผลพบว่า วัตถุดิบที่ซื้อมาไม่ตรงตามสูตรที่กำหนด ในฐานะหัวหน้าทีม ควรดำเนินการตามหลักการตรวจสอบแผนอย่างไร",
         options: [
             "ยกเลิกโครงการ เนื่องจากวัตถุดิบไม่ตรงตามสูตร",
             "เปลี่ยนผู้รับผิดชอบงานจัดซื้อวัตถุดิบเป็น นาย ก. ทันที",
@@ -435,7 +435,7 @@ const questionBank = [
     },
     {
          topic: "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
-        question: "สถานการณ์ : ร้านขายอุปกรณ์อิเล็กทรอนิกส์มียอดขายตกต่ำ นาย A ซึ่งเป็นเจ้าของร้านสังเกตว่า ลูกค้าส่วนใหญ่ใช้เวลาในร้านไม่นานและตัดสินใจซื้อสินค้าน้อยลง นาย A จะวิเคราะห์สถานการณ์เพื่อระบุ ปัญหาที่แท้จริงได้อย่างไร",
+        question: "<b>สถานการณ์</b> : ร้านขายอุปกรณ์อิเล็กทรอนิกส์มียอดขายตกต่ำ นาย A ซึ่งเป็นเจ้าของร้านสังเกตว่า ลูกค้าส่วนใหญ่ใช้เวลาในร้านไม่นานและตัดสินใจซื้อสินค้าน้อยลง นาย A จะวิเคราะห์สถานการณ์เพื่อระบุ ปัญหาที่แท้จริงได้อย่างไร",
         options: [
             "สังเกตพฤติกรรมและสอบถามความพึงพอใจของลูกค้า",
             "จัดโพรโมชันลดราคาสินค้าเพื่อกระตุ้นยอดขายทันที",
@@ -448,7 +448,7 @@ const questionBank = [
     },
     {
          topic: "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
-        question: "สถานการณ์ : จากข้อมูลการสำรวจพบว่า ลูกค้าจำนวนมากยกเลิกการใช้บริการส่งอาหารขององค์กร เนื่องจากราคาค่าจัดส่งแพง ทีมควรวิเคราะห์ข้อมูลนี้เพื่อสร้างแนวทางแก้ปัญหาอย่างไร",
+        question: "<b>สถานการณ์</b> : จากข้อมูลการสำรวจพบว่า ลูกค้าจำนวนมากยกเลิกการใช้บริการส่งอาหารขององค์กร เนื่องจากราคาค่าจัดส่งแพง ทีมควรวิเคราะห์ข้อมูลนี้เพื่อสร้างแนวทางแก้ปัญหาอย่างไร",
         options: [
             "แจ้งให้ลูกค้าทราบว่าบริษัทไม่สามารถลดค่าจัดส่งได้",
             "ยกเลิกบริการจัดส่งอาหารและเปลี่ยนไปขายอาหารหน้าร้านแทน",
@@ -474,7 +474,7 @@ const questionBank = [
     },
     {
          topic: "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
-        question: "สถานการณ์ : ผู้ผลิตรายหนึ่งได้รับรายงานว่าผลิตภัณฑ์มีข้อผิดพลาดหลังจากส่งถึงมือลูกค้าแล้ว ควรจะวิเคราะห์สถานการณ์ตามหลักการแก้ปัญหาอย่างไร",
+        question: "<b>สถานการณ์</b> : ผู้ผลิตรายหนึ่งได้รับรายงานว่าผลิตภัณฑ์มีข้อผิดพลาดหลังจากส่งถึงมือลูกค้าแล้ว ควรจะวิเคราะห์สถานการณ์ตามหลักการแก้ปัญหาอย่างไร",
         options: [
             "ตั้งทีมเฉพาะกิจเพื่อรับเรื่องร้องเรียนจากลูกค้าโดยเฉพาะ",
             "จัดทำแบบสอบถามเพื่อสำรวจความพึงพอใจของลูกค้า",
@@ -487,7 +487,7 @@ const questionBank = [
     },
     {
          topic: "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
-        question: "สถานการณ์ : จากประสบการณ์ในอดีตที่กลุ่มของผู้เรียนเคยทำโครงการล้มเหลวเพราะขาดการวางแผนที่ติ ผู้เรียนควรป่าประสบการณ์นั้นมาประยุกต์ใช้ในการทำโครงการใหม่ได้อย่างไร",
+        question: "<b>สถานการณ์</b> : จากประสบการณ์ในอดีตที่กลุ่มของผู้เรียนเคยทำโครงการล้มเหลวเพราะขาดการวางแผนที่ติ ผู้เรียนควรป่าประสบการณ์นั้นมาประยุกต์ใช้ในการทำโครงการใหม่ได้อย่างไร",
         options: [
             "ไม่ทำโครงการที่มีความเสี่ยงสูงอีก",
             "วางแผนงานอย่างละเอียดและรอบคอบก่อนเริ่มต้นโครงการ",
@@ -500,7 +500,7 @@ const questionBank = [
     },
     {
          topic: "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
-        question: "สถานการณ์ : ในระหว่างการปฏิบัติงาน โครงการที่รับผิดชอบเกิดปัญหาที่ไม่คาดคิดและต้องใช้เวลา และทรัพยากรเพิ่มขึ้น ผู้เรียนควรแสดงความมุ่งมั่นในการแก้ปัญหาอย่างไร",
+        question: "<b>สถานการณ์</b> : ในระหว่างการปฏิบัติงาน โครงการที่รับผิดชอบเกิดปัญหาที่ไม่คาดคิดและต้องใช้เวลา และทรัพยากรเพิ่มขึ้น ผู้เรียนควรแสดงความมุ่งมั่นในการแก้ปัญหาอย่างไร",
         options: [
             "ขอให้ผู้บริหารเลื่อนกำหนดการในการส่งงาน",
             "รายงานกับทางครูที่ปรึกษาว่าไม่สามารถทำโครงการให้สำเร็จได้",
@@ -513,7 +513,7 @@ const questionBank = [
     },
     {
          topic: "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
-        question: "สถานการณ์ : หากคอมพิวเตอร์ที่ใช้ทำงานเกิดอาการค้างและไม่ตอบสนองต่อคำสั่งใด ๆ จะใช้วิธีการ แก้ปัญหาอย่างเป็นระบบได้อย่างไร",
+        question: "<b>สถานการณ์</b> : หากคอมพิวเตอร์ที่ใช้ทำงานเกิดอาการค้างและไม่ตอบสนองต่อคำสั่งใด ๆ จะใช้วิธีการ แก้ปัญหาอย่างเป็นระบบได้อย่างไร",
         options: [
             "ตรวจสอบการทำงานของโปรแกรมที่กำลังใช้งานอยู่ ปิดโปรแกรมที่ไม่จำเป็น และหากยังไม่หาย ให้รีสตาร์ตเครื่องอย่างถูกวิธี",
             "ถอดปลั๊กออกและรอจนกว่าเครื่องจะกลับมาทำงานตามปกติ",
@@ -526,7 +526,7 @@ const questionBank = [
     },
     {
          topic: "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
-        question: "สถานการณ์ : นางสาว B ได้รับคำร้องเรียนจากลูกค้าว่าสินค้ามีตำหนิ ควรประยุกต์ใช้ทักษะการระบุ ปัญหาเพื่อแก้ไขสถานการณ์อย่างไร",
+        question: "<b>สถานการณ์</b> : นางสาว B ได้รับคำร้องเรียนจากลูกค้าว่าสินค้ามีตำหนิ ควรประยุกต์ใช้ทักษะการระบุ ปัญหาเพื่อแก้ไขสถานการณ์อย่างไร",
         options: [
             "มอบส่วนลดเพื่อชดเชยความเสียหายให้แก่ลูกค้าทันที",
             "ขอโทษลูกค้าและรับสินค้าคืนทันที    ",
@@ -565,7 +565,7 @@ const questionBank = [
     },
     {
          topic: "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
-        question: "สถานการณ์ : นาย C ได้รับมอบหมายให้ทำโครงการจัดอบรมพนักงานใหม่ แต่ในขั้นตอนการวางแผน เขาไม่ได้จัดทำ Work Breakdown Structure (WBS) ซึ่งส่งผลเสียที่สำคัญที่สุดต่อโครงการตามหลักการคิด เป็นขั้นตอนในข้อใด",
+        question: "<b>สถานการณ์</b> : นาย C ได้รับมอบหมายให้ทำโครงการจัดอบรมพนักงานใหม่ แต่ในขั้นตอนการวางแผน เขาไม่ได้จัดทำ Work Breakdown Structure (WBS) ซึ่งส่งผลเสียที่สำคัญที่สุดต่อโครงการตามหลักการคิด เป็นขั้นตอนในข้อใด",
         options: [
             "โครงการไม่สามารถนำไปพัฒนาต่อยอดเป็นนวัตกรรมใหม่ได้",
             "โครงการอาจเกิดความคลุมเครือ ไม่สามารถกำหนดขอบเขตงานที่ชัดเจน และนำไปสู่การทำงาน เกินขอบเขต",
@@ -578,7 +578,7 @@ const questionBank = [
     },
     {
          topic: "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
-        question: "สถานการณ์ : บริษัทได้มีการกำหนดเป้าหมาย คือ เป็นองค์กรที่มีนวัตกรรมผลิตภัณฑ์มากที่สุด ในอาเซียน หากฝ่ายผลิตยังคงทำงานด้วยวิธีการเดิม โดยไม่เสนอแนวทางการปรับปรุงกระบวนการใด ๆ แสดงว่าเกิดปัญหาความไม่สอดคล้องในระดับใดเป็นหลัก",
+        question: "<b>สถานการณ์</b> : บริษัทได้มีการกำหนดเป้าหมาย คือ เป็นองค์กรที่มีนวัตกรรมผลิตภัณฑ์มากที่สุด ในอาเซียน หากฝ่ายผลิตยังคงทำงานด้วยวิธีการเดิม โดยไม่เสนอแนวทางการปรับปรุงกระบวนการใด ๆ แสดงว่าเกิดปัญหาความไม่สอดคล้องในระดับใดเป็นหลัก",
         options: [
             "เป้าหมายระดับองค์กรไม่สอดคล้องกับภารกิจ",
             "เป้าหมายระดับฝ่ายหรือแผนกไม่สอดคล้องกับภาระงาน",
@@ -591,7 +591,7 @@ const questionBank = [
     },
     {
          topic: "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
-        question: "สถานการณ์ : แผนกซ่อมบำรุงรถยนต์ของบริษัทแห่งหนึ่งพบว่ามีการเปลี่ยนอะไหล่ที่รับประกันไป แล้วซ้ำ ๆ บ่อยครั้ง โดยทุกครั้งจะแก้ไขโดยการเปลี่ยนอะไหลใหม่ตามขั้นตอน ผู้จัดการแผนกที่ใช้การคิด เชิงองค์รวม ควรเลือกแนวทางการแก้ปัญหาตามข้อใดเพื่อให้เกิดความยั่งยืน",
+        question: "<b>สถานการณ์</b> : แผนกซ่อมบำรุงรถยนต์ของบริษัทแห่งหนึ่งพบว่ามีการเปลี่ยนอะไหล่ที่รับประกันไป แล้วซ้ำ ๆ บ่อยครั้ง โดยทุกครั้งจะแก้ไขโดยการเปลี่ยนอะไหลใหม่ตามขั้นตอน ผู้จัดการแผนกที่ใช้การคิด เชิงองค์รวม ควรเลือกแนวทางการแก้ปัญหาตามข้อใดเพื่อให้เกิดความยั่งยืน",
         options: [
             "หยุดการแก้ไขที่อาการ และหาสาเหตุรากเหง้าโดยตรวจสอบคุณภาพของอะไหล่จากผู้ผลิตหรือ กระบวนการติดตั้ง",
             "ประเมินผลกระทบของปัญหานี้ต่อภาพลักษณ์ของบริษัทในเชิงนามธรรม",
@@ -604,7 +604,7 @@ const questionBank = [
     },
     {
     topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
-    question: "Situation: Ending a Business Call Politely\n\nClient: Thank you for your help today.\nRepresentative: ______________\nClient: I'll be in touch again soon.",
+    question: "<b>Situation</b>: Ending a Business Call Politely\n\nClient: Thank you for your help today.\nRepresentative: ______________\nClient: I'll be in touch again soon.",
     options: [
         "What do you think about this idea?",
         "I'll check the calendar.",
@@ -617,7 +617,7 @@ const questionBank = [
     },
     {
     topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
-    question: "Situation : Paying the Bill\n\nWaiter: Here's your bill.\nCustomer: I'll pay by card.\nWaiter: ____________________",
+    question: "<b>Situation</b> : Paying the Bill\n\nWaiter: Here's your bill.\nCustomer: I'll pay by card.\nWaiter: ____________________",
     options: [
         "Would you like a receipt?",
         "What time will you leave?",
@@ -630,7 +630,7 @@ const questionBank = [
     },
     {
     topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
-    question: "Situation : Greeting Someone\n\nAnna: Hello, nice to meet you._________________\nJohn: Nice to meet you too. I'm from sydney.",
+    question: "<b>Situation</b> : Greeting Someone\n\nAnna: Hello, nice to meet you._________________\nJohn: Nice to meet you too. I'm from sydney.",
     options: [
         "What's your name?",
         "Where are you from?",
@@ -643,7 +643,7 @@ const questionBank = [
     },
     {
     topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
-    question: "Situation : In a hotel room\n\nGuest:Hello.______________\nReceptionnist: Of cuorse. Your food will be delivered in 30 minutes.",
+    question: "<b>Situation</b> : In a hotel room\n\nGuest:Hello.______________\nReceptionnist: Of cuorse. Your food will be delivered in 30 minutes.",
     options: [
         "I'd like to order a taxi",
         "Can i order some food to my room?",
@@ -656,7 +656,7 @@ const questionBank = [
     },
     {
     topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
-    question: "Situation : At the doctor's office\n\nDoctor: What seems to be the problem?\nPatient:_______________\nDoctor: I see I'll prescribe you some medicine.",
+    question: "<b>Situation</b> : At the doctor's office\n\nDoctor: What seems to be the problem?\nPatient:_______________\nDoctor: I see I'll prescribe you some medicine.",
     options: [
         "You look sick today",
         "I've been coughing and feel tired.",
@@ -669,7 +669,7 @@ const questionBank = [
     },
     {
     topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
-    question: "Situation : Giving and responding to advice\n\nFriend: You don't look well. Are you okay?\nYou: I have a sore throat and fell weak\nFriend:______________\nYou:Okay,I'll go tomorrow",
+    question: "<b>Situation</b> : Giving and responding to advice\n\nFriend: You don't look well. Are you okay?\nYou: I have a sore throat and fell weak\nFriend:______________\nYou:Okay,I'll go tomorrow",
     options: [
         "I have some medicine",
         "You should see a doctor",
@@ -682,7 +682,7 @@ const questionBank = [
     },
     {
     topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
-    question: "Situation : At a Clothes Shop\n\nCustomer: Excuse me.__________________\nAssistant: Yes, of course. The changing room is at the back.",
+    question: "<b>Situation</b> : At a Clothes Shop\n\nCustomer: Excuse me.__________________\nAssistant: Yes, of course. The changing room is at the back.",
     options: [
         "Can I try this on?",
         "Do you have this in blue?",
@@ -695,7 +695,7 @@ const questionBank = [
     },
     {
     topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
-    question: "Situation : Asking for directions\n\nA: Excuse me. Can you tell me how to get to the train station?\nB: Sure.______________",
+    question: "<b>Situation</b> : Asking for directions\n\nA: Excuse me. Can you tell me how to get to the train station?\nB: Sure.______________",
     options: [
         "It's next to the bank",
         "Turn left at the corner, then go straight.",
@@ -708,7 +708,8 @@ const questionBank = [
     },
     {
     topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
-    passage: "Conversation: For items 55-56\n\nTom: Hey Sarah, have you seen the new Marvel movie yet?\nSarah: Not yet! ...\nTom: Oh no! ...",    question: "What is the main idea of the conversation?",
+    group: "g55",
+    passage: "<b>Conversation</b>: For items 55-56\n\nTom: Hey Sarah, have you seen the new Marvel movie yet?\nSarah: Not yet! I was planning to go last night, nut the tickets were sold out.\nTom: Oh no! I watched it yesterday-it was amazing. Try booking online next time.",    question: "What is the main idea of the conversation?",
     options: [
         "They are discussing a school project.",
         "They are talking about booking a hotel.",
@@ -717,11 +718,12 @@ const questionBank = [
         "They are talking about a concert."
     ],
     answer: 2,
-    explanation: "..."
+    explanation: "บทสนทนาพูดถึงหนัง Marvel และกา"
     },
     {
     topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
-    passage:"้When did Tom watch the movie?",
+    group: "g55",
+    question: "When did Tom watch the movie?",
     options: [
         "Last night",
         "Yesterday",
@@ -733,17 +735,229 @@ const questionBank = [
     explanation: "Tom พูกว่า yesterday ซึ่งระบุเวลาที่ดูหนังอย่างชัดเจนว่าเมื่อวานนี้"
     },
     {
-    topic: "องค์ประกอบที่ 8 สมรรถนะเทคโนโลยีดิจิทัล (Digital Literacy) จำนวน 70 ข้อ แบบปรนัย 5 ตัวเลือก",
-    passage:"หน่วยความจำ ROM (Read-Only Memory)ในปัจจุบันถูกพฒนาให้มีความสามารถที่เพิ่มขึ้นอย่างไร",
+    topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    group: "g57",
+    passage:"<b>Talk 1</b>: For items 57-59\n\nGood afternoon, everyone. Please be rminded that the library will close early at 5 p.m. this Friday for a specoal event. Make sure to return all borrowed books by thursday to avoid late fees. We apprecoate your cooperartion and hope to see you at the event.",    question: "What is the tone of the speaker?",
     options: [
-        "เก็บข้อมูลได้ถาวรแม้ไฟดับ และสามารถแก้ไขข่อมูลได้ด้วยโปรแกรมพิเศษ",
-        "เก็บข้อมูลได้เฉพาะเมื่อมีกระแสไฟฟ้า มีความเร็วสูง และใช้เป็นพื้นที่ทำงานชั่วคราว",
-        "เก็บข้อมูลได้ถาวรแม้ไฟดับ และใช้เก็บโปรแกรม BIOS",
-        "เก็บข้อมูลได้เฉพาะเมื่อมีกระแสไฟฟ้า แต่ไม่สามารถแก้ไขข้อมูลได้",
-        "เก็บข้อมูลได้ถาวร มีความเร็วช้า และราคาถูกกว่าหน่วยความจำหลัก"
+        "Friendly",
+        "Angry",
+        "Bored",
+        "Sad",
+        "Excited"
+    ],
+    answer: 0,
+    explanation: "น้ำเสียงสุภาพและเป็นมิตร แจ้งข่าวให้ทราบด้วยความใส่ใจ"
+    },
+    {
+    topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    group: "g57",
+    question: "What is the purpose of the speaker's annnounecement?",    options: [
+        "To inform about early library closing",
+        "To cancel the special event",
+        "To annnounce new library books",
+        "To invite students to a lecture",
+        "To explain library rule"
+    ],
+    answer: 0,
+    explanation: "ประกาศแจ้งให้ทราบว่า ห้องสมุดจะปิดเร็วขึ้นในวันศุกร์"
+    },
+    {
+    topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    group: "g57",
+    question: "How Does the listener probably fell about the situation?",
+    options: [
+        "Frustrated",
+        "Confident",
+        "Prepared",
+        "Uninterested",
+        "Confused"
+    ],
+    answer: 2,
+    explanation: "ผู้ฟังได้รับข้อมูลล่วงหน้าเกี่ยวกับเวลาปิดห้องสมุดและการคืนหนังสือ จึงน่าจะเตรียมตัวได้ทันเวลา"
+    },
+    {
+    topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    group: "g60",
+    passage:"<b>Announncement 1</b>:For items 60-61\n\nDear residents, We would like too infrom you that starting next Monday, the apartment maanagement will conduct elevator maintenance for safety checks and necessary repairs. This maintenance work is expected to last for five days, from 8 a.m. to 6 p.m. daily. During this period, the elevators will be out of service, and we kindly ask all resident to use the stairs for accessingtheir floors. We apologize for any inconvenience this may cause, especially for those living on higher floors or with mobility issues. Please plan accordingly and take extra care when using the stairs. In addition, we will increase the frequency of cleaning in all common areas and request your cooperation in keeping these spaces tidy. If you have any questions or require assistance, please conntacr the management office. Thank you for your understanding and cooperation.",     question: "What can be inferred from the announcement about the elevator service?",
+    options: [
+        "The elevators will be operating as usual during the maintenance period",
+        "Elevator maintenance will be done only during the night.",
+        "Elevators will not be available for use during the maintenance hours.",
+        "Elevator repairs will be completed in one day.",
+        "The maintenance will not affect elevator use."
+    ],
+    answer: 2,
+    explanation: "ประกาศแจ้งว่าในช่วงเวลา 8 โมงเช้าถึง 6 โมงเย็นลิฟต์จะไม่สามารถใช้งานได้"
+    },
+    {
+    topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    group: "g60",
+    question: "What is the listener likely to do after hearing this announcement?",
+    options: [
+        "Use the stairs to access their apartment during the maintenance preiod",
+        "Avoid going outside the apartment building",
+        "Complain to the management office about the maintenance.",
+        "Ignore the annoucement and use the elevator as normal.",
+        "Move to a different apartment temporarily."
+    ],
+    answer: 0,
+    explanation: "ผู้ฟังถูกแนะนำให้ไปใช้บันไดช่วงซ่อมลิฟต์"
+    },
+    {
+    topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    group: "g62",
+    passage: "<b>Conversation 1 </b>:For item 62\n\nWoman: Hello! How can I help you today?\nMan:Hi, I need some information about transportation options to the city center\nWoman: Of course! You can take the airport shuttle bus, taxi, or the metro. What's your prefernce?\nMan: I'd like something affordable but convenient.\nWoman: Then the shuttle bis is a good choice. Itruns every 30 minutes and costs 5 dollars.\nMan: Great! Thank you for your help." ,      questions: "What is the most likely relationship between the speakers?",
+    options: [
+        "Flight attendant and passenger",
+        "Tourist and hotel receptionist",
+        "Passenger and airport information staff",
+        "Tour guide and tourist",
+        "Taxi driver and passenger"
+    ],
+    answer: 2,
+    explanation: "ผู้หญิงทำหน้าที่ให้ข้อมูลเกี่ยวกับการเดินทางจากสนามบิน เหมือนเจ้าหน้าที่ข้อมูลสนามบินที่ช่วยผู้โดยสาร"
+    },
+        {
+    topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    group: "g63",
+    passage: `<b>Directions</b>: Choose the best answer to complete the student registration form.
+
+    <div style="text-align:center"><b>Student Registration Form</b></div><i>Please write your information.</i>
+    Full Name: Mark Chen
+    Date of Birth: 1998, October 22
+    Country: United States
+    Email: mark.chen.la@outlook.com
+    Phone Number: +1 (213) 555-7890
+    Address: 456 Sunset Blvd, Los Angeles, CA 90028, USA
+    Emergency Contact Person: Linda Chen
+    Phone Number (Emergency Contact): +1 (626) 555-1234
+    Are you a student? (Please tick one)  ☑ Yes   ☐ No
+    What is your nationality? ____ (63) ____
+    What languages do you speak? Mandarin Chinese, English
+    What is your goal for studying English? (For example: for work, to travel, to make friends)
+    To improve fluency for professional communication and social interaction.
+    Please tell us about your hobbies. (For example: reading books, playing sports)
+    I ____ (64) ____, photography, and exploring different cuisines.`,
+    question: "Choose the best answer for (63).",
+    options: [
+        "China",
+        "Japan",
+        "America",
+        "Taiwanese",
+        "United States"
+    ],
+    answer: 3,
+    explanation: "Taiwanese เป็นสัญชาติของคนไต้หวัน"
+    },
+    {
+    topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    group: "g63",
+    question: "Choose the best answer for (64).",
+    options: [
+        "enjoy hiking",
+        "enjoy to hike",
+        "enjoyed hiking",
+        "enjoyed to hike",
+        "to enjoy hiking"
+    ],
+    answer: 0,
+    explanation: "ตามหลักไวยากรณ์ enjoy + Gerund 'I enjoy hiking'"
+    },
+    {
+    topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    group: "g65",
+    passage: `<b>Directions</b>: Choose the best answer to complete the dairy.
+
+    November 10
+    The last few weeks have been so busy! I just finished a new song. I'm__(65)__everyone
+    to hear it. It's been great to spend more time in the studio, working on my music. My fans
+    are the best, and I hope they like what I've been creating
+    Today,I__(66)__a video call with my family. It's always nice to see them, evem if it's
+    just on a screen. I miss them a lot, but I'm happy doing what I love. After the call, I went
+    __(67)__in the park near my house. The weather was perfect. It was a good day.`,
+    questions: "Choose the best answer for (65).",
+    options: [
+        "excited by",
+        "exciting with",
+        "excited for",
+        "exciting to",
+        "excited on"
+    ],
+    answer: 2,
+    explanation: "ใช้เมื่อเรารู้สึกตื่นเต้นเกี่ยวกับสิ่งที่กำลังจะเกิดขึ้นเช่น 'I'm excited for everyone to hear it.'"
+    },
+    {
+    topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    group: "g65",
+    question: "Choose the best answer for (66).",
+    options: [
+        "has",
+        "had",
+        "have",
+        "having",
+        "to have"
     ],
     answer: 1,
-    explanation: "RAM (Random Access Memory) เป็นหน่วยความจำที่จะเก็บข้อมูลไว้ได้เฉพาะเมื่อมีกระแสไฟฟ้ามาหล่อเลี่ยง หากแิดเครื่องหรือไฟดับ ข้อมูลที่เก็บอยู่ภายใน RAM จะสูญหายไปหมด แต่เป็นหน่วยความจำที่มีความเร็วในการอ่านและเขียนข้อมูลสูงมาก จึงเหมาะที่จะนำไปใช้เป็นพื้นที่ทำงานชั่วคราวของระบบ"
+    explanation: "'had' เป็น past tense ของ 'have' ใช้กับเหตุการณ์ที่เกิดขึ้นแล้วในวันนี้ (Today)"
+    },
+    {
+    topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    group: "g65",
+    question: "Choose the best answer for (67).",
+    options: [
+        "For a walk out",
+        "a walk for out",
+        "an out walk for",
+        "a walk out for",
+        "out for a walk"
+    ],
+    answer: 4,
+    explanation: "'go out for a walk' เป็นวลีที่ใช้ทั่วไป"
+    },
+        {
+    topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    group: "g68",
+    passage: `<b>Directions</b>: Choose the best answer to complete the news.
+
+<div style="text-align:center"><b>Online hate and rising vitriol: deep divisions amid shaky peace between Thailand and Cambodia</b></div>A shaky peace exists between Thailand and Cambodia following a recent conflict that resulted in at least 43 deaths. The fragile relationship has been worsened by rising online hate, disinformation, and ____ (68) ____ on social media platforms like TikTok and Facebook. This digital vitriol has amplified long-standing historical rivalries and cultural disputes, ____ (69) ____ those over the Angkor Wat temple. The tensions have had a real-world impact, with the once-bustling border now shut, causing many to return home. Although a ceasefire is in place, political analysts ____ (70) ____ long-term stability, as core issues like border demarcation remain unresolved. The article ends with a call for peaceful dialogue.<div style="text-align:right;font-size:13px;margin-top:12px"><i>source: www.theguardian.com</i></div>`,
+    question: "Choose the best answer for (68).",
+    options: [
+        "nationalistic rhetoric spread",
+        "rhetoric nationnalistic spreada",
+        "spred rhetoric nationalistic",
+        "rhetoric spread natioonalistic",
+        "nationalistic spread rhetoric"
+    ],
+    answer: 0,
+    explanation: "ถูกต้องตามหลักไวยากรณ์ และหมายความว่า'การแพร่กระจายวาทกรรมชาตินิยม'"
+    },
+    {
+    topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    group: "g68",
+    question: "Choose the best answer for (69).",
+    options: [
+        "as",
+        "like",
+        "such as",
+        "an example of",
+        "exemplifying that"
+    ],
+    answer: 2,
+    explanation: "ใช้เพื่อยกตัวอย่าง 'เช่น' โดยจะมีคำนามหรือกลุ่มคำนามตามหลัง และมักมีเครื่องหมายจุลภาค(,)อยู่ด้านหน้า"
+    },
+    {
+    topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    group: "g68",
+    question: "Choose the best answer for (70).",
+    options: [
+        "have been concerned to",
+        "were concerning with",
+        "will be concerning by",
+        "are concerned about",
+        "had concerned of"
+    ],
+    answer: 3,
+    explanation: "ใช้เพื่อแสดงคความกังวลในปัจจุบัน และ are ใช้กับประธานพหูพจน์"
     },
     
 ];
@@ -765,17 +979,44 @@ function buildShuffledQuestions() {
     const ids = questionBank.map((q, id) => id).filter(id =>
         currentTopic === "__all__" || questionBank[id].topic === currentTopic);
 
-    return shuffleArray(ids).map(id => {
+    // ข้อที่มี group เดียวกันรวมเป็นก้อนเดียว (เรียงตามลำดับที่เขียนไว้)
+    const units = [];
+    const unitOfGroup = {};
+    ids.forEach(id => {
+        const g = questionBank[id].group;
+        if (!g) {
+            units.push([id]);
+        } else {
+            if (unitOfGroup[g] === undefined) {
+                unitOfGroup[g] = units.length;
+                units.push([]);
+            }
+            units[unitOfGroup[g]].push(id);
+        }
+    });
+
+    // สุ่มลำดับของ "ก้อน" แล้วคลี่ออกเป็นลำดับข้อ
+    const orderedIds = shuffleArray(units).flat();
+
+    // บทพูด/บทอ่านที่ใช้ร่วมกันในกลุ่ม (เอาจากข้อที่มี passage)
+    const groupPassage = {};
+    questionBank.forEach(q => {
+        if (q.group && q.passage && !groupPassage[q.group]) {
+            groupPassage[q.group] = q.passage;
+        }
+    });
+
+    return orderedIds.map(id => {
         const q = questionBank[id];
-        const order = shuffleArray(q.options.map((o, i) => i)); // order[ตำแหน่งใหม่] = ตำแหน่งเดิม
+        const order = shuffleArray(q.options.map((o, i) => i));
         return {
-        id,
-        order,
-        passage: q.passage || "",
-        question: q.question,
-        options: order.map(i => q.options[i]),
-        answer: order.indexOf(q.answer),
-        explanation: q.explanation
+            id,
+            order,
+            passage: q.passage || groupPassage[q.group] || "",
+            question: q.question,
+            options: order.map(i => q.options[i]),
+            answer: order.indexOf(q.answer),
+            explanation: q.explanation
         };
     });
 }
@@ -1247,11 +1488,11 @@ function renderQuestion() {
         `ข้อที่ ${currentQuestion + 1} จาก ${questions.length}`;
 
         const qEl = document.getElementById("questionText");
-    qEl.textContent = question.question;
+    qEl.innerHTML = question.question;
     qEl.style.whiteSpace = "pre-line";
 
     const passageEl = document.getElementById("questionPassage");
-    passageEl.textContent = question.passage || "";
+    passageEl.innerHTML = question.passage || "";
     passageEl.style.cssText =
         "border:2px solid var(--text-2);border-radius:4px;padding:16px 20px;" +
         "margin-bottom:22px;line-height:1.9;white-space:pre-line;";
@@ -1650,7 +1891,7 @@ function showReview() {
 
         const heading = document.createElement("h3");
 
-        heading.textContent =
+        heading.innerHTML =
             `ข้อ ${index + 1}. ${question.question}`;
 
         const userText = document.createElement("p");
