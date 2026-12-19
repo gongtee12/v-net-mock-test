@@ -806,7 +806,7 @@ const questionBank = [
     {
     topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
     group: "g62",
-    passage: "<b>Conversation 1 </b>:For item 62\n\nWoman: Hello! How can I help you today?\nMan:Hi, I need some information about transportation options to the city center\nWoman: Of course! You can take the airport shuttle bus, taxi, or the metro. What's your prefernce?\nMan: I'd like something affordable but convenient.\nWoman: Then the shuttle bis is a good choice. Itruns every 30 minutes and costs 5 dollars.\nMan: Great! Thank you for your help." ,      questions: "What is the most likely relationship between the speakers?",
+    passage: "<b>Conversation 1 </b>:For item 62\n\nWoman: Hello! How can I help you today?\nMan:Hi, I need some information about transportation options to the city center\nWoman: Of course! You can take the airport shuttle bus, taxi, or the metro. What's your prefernce?\nMan: I'd like something affordable but convenient.\nWoman: Then the shuttle bis is a good choice. Itruns every 30 minutes and costs 5 dollars.\nMan: Great! Thank you for your help." ,      question: "What is the most likely relationship between the speakers?",
     options: [
         "Flight attendant and passenger",
         "Tourist and hotel receptionist",
@@ -875,7 +875,7 @@ const questionBank = [
     Today,I__(66)__a video call with my family. It's always nice to see them, evem if it's
     just on a screen. I miss them a lot, but I'm happy doing what I love. After the call, I went
     __(67)__in the park near my house. The weather was perfect. It was a good day.`,
-    questions: "Choose the best answer for (65).",
+    question: "Choose the best answer for (65).",
     options: [
         "excited by",
         "exciting with",
@@ -959,7 +959,1958 @@ const questionBank = [
     answer: 3,
     explanation: "ใช้เพื่อแสดงคความกังวลในปัจจุบัน และ are ใช้กับประธานพหูพจน์"
     },
+    {
+    topic: "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)",
+    question: `What should you do when you see the sign below?
+
+    <div style="text-align:center"><img src="Image/q71.gif" alt="Refer to instruction manual sign" style="max-width:320px;width:100%;"></div><div style="text-align:center;font-size:12px;font-style:italic;margin-top:6px">source: www.seton.co.uk</div>`,
+    options: [
+        "You should seek help from others.",
+        "You should continue without reading.",
+        "You should push the button immediately.",
+        "You should read the manual before using the machine.",
+        "You should start using the machine without instructions."
+    ],
+    answer: 3,
+    explanation: ""
+    },
     
+    // ===== ชุดที่4 (148 ข้อ) : เพิ่มใหม่ ไม่ได้แก้ข้อเดิม =====
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "จุดมุ่งหมายสำคัญของการทำงานในองค์กรคือข้อใด",
+    options: [
+        "ทำงานให้เสร็จเร็วที่สุด",
+        "ทำงานให้บรรลุเป้าหมายขององค์กร",
+        "ทำงานเฉพาะส่วนที่ตนเองชอบ",
+        "หลีกเลี่ยงความรับผิดชอบ",
+        "ทำงานโดยไม่ต้องวางแผน"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "หากองค์กรกำหนดกฎระเบียบในการทำงาน พนักงานควรปฏิบัติอย่างไร",
+    options: [
+        "ปฏิบัติตามเฉพาะเวลามีหัวหน้า",
+        "เลือกปฏิบัติตามความสะดวก",
+        "ปฏิบัติตามกฎระเบียบอย่างเคร่งครัด",
+        "ปฏิบัติตามเพื่อนร่วมงานเท่านั้น",
+        "ไม่จำเป็นต้องปฏิบัติตาม"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "ข้อใดแสดงถึงความรับผิดชอบในการทำงาน",
+    options: [
+        "ส่งงานตรงตามเวลาที่กำหนด",
+        "โยนความผิดให้ผู้อื่น",
+        "หลีกเลี่ยงงานที่ได้รับมอบหมาย",
+        "ลางานโดยไม่แจ้งให้ทราบ",
+        "ปฏิเสธงานที่ยากทุกครั้ง"
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "หากพบอุปกรณ์ในสถานที่ทำงานชำรุด ควรทำอย่างไร",
+    options: [
+        "ใช้งานต่อไป",
+        "ซ่อมเองโดยไม่มีความรู้",
+        "นำไปทิ้งทันที",
+        "แจ้งผู้รับผิดชอบให้ตรวจสอบ",
+        "ปล่อยทิ้งไว้โดยไม่แจ้งใคร"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "การรักษาความลับขององค์กรแสดงถึงคุณธรรมข้อใด",
+    options: [
+        "ความเสียสละ",
+        "ความรวดเร็ว",
+        "ความกล้าหาญ",
+        "ความอดทน",
+        "ความซื่อสัตย์"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "เหตุใดการตรงต่อเวลาจึงมีความสำคัญ",
+    options: [
+        "ทำให้ไม่ต้องทำงานมาก",
+        "ช่วยให้งานดำเนินไปตามแผน",
+        "ทำให้ได้รับวันหยุดเพิ่ม",
+        "ทำให้ไม่ต้องรายงานหัวหน้า",
+        "ทำให้ไม่ต้องทำงานร่วมกับผู้อื่น"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "ข้อใดเป็นการใช้ทรัพยากรขององค์กรอย่างเหมาะสม",
+    options: [
+        "เปิดไฟทิ้งไว้ตลอดเวลา",
+        "ใช้วัสดุสิ้นเปลืองโดยไม่จำเป็น",
+        "ปิดไฟและอุปกรณ์เมื่อไม่ใช้งาน",
+        "นำอุปกรณ์ขององค์กรกลับบ้าน",
+        "ใช้กระดาษเพียงด้านเดียวเสมอ"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "การแต่งกายให้เหมาะสมกับสถานที่ทำงานแสดงถึงสิ่งใด",
+    options: [
+        "ความร่ำรวย",
+        "ความมีอำนาจ",
+        "ความสามารถพิเศษ",
+        "ความเป็นมืออาชีพ",
+        "ความได้เปรียบในการแข่งขัน"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "หากทำงานผิดพลาดควรปฏิบัติอย่างไร",
+    options: [
+        "ปกปิดความผิดพลาด",
+        "โทษเพื่อนร่วมงาน",
+        "หยุดทำงานทันที",
+        "ไม่รายงานให้หัวหน้าทราบ",
+        "ยอมรับและรีบแก้ไข"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "การปฏิบัติต่อลูกค้าอย่างสุภาพช่วยส่งเสริมสิ่งใด",
+    options: [
+        "การลดจำนวนพนักงาน",
+        "ภาพลักษณ์ที่ดีขององค์กร",
+        "การลดเวลาพัก",
+        "การเพิ่มค่าใช้จ่าย",
+        "การลดคุณภาพบริการ"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "ข้อใดเป็นการปฏิบัติตามหลักความปลอดภัย",
+    options: [
+        "วิ่งเล่นในสถานที่ทำงาน",
+        "ใช้เครื่องจักรโดยไม่ศึกษาวิธีใช้",
+        "สวมอุปกรณ์ป้องกันตามลักษณะงาน",
+        "วางสิ่งของกีดขวางทางเดิน",
+        "ใช้อุปกรณ์ที่ชำรุด"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "หากได้รับมอบหมายงานที่ไม่เข้าใจ ควรทำอย่างไร",
+    options: [
+        "สอบถามผู้มอบหมายงานให้ชัดเจน",
+        "ปฏิเสธทันที",
+        "ทำตามความเข้าใจของตนเอง",
+        "ให้เพื่อนทำแทน",
+        "ไม่ดำเนินการใด ๆ"
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "ข้อใดแสดงถึงเจตคติที่ดีในการทำงาน",
+    options: [
+        "ไม่รับฟังความคิดเห็น",
+        "ทำงานเฉพาะที่ได้รับผลประโยชน์",
+        "หลีกเลี่ยงการทำงานร่วมกับผู้อื่น",
+        "มีความกระตือรือร้นและพร้อมเรียนรู้",
+        "ปฏิเสธการเปลี่ยนแปลง"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "การนำความรู้ที่เรียนมาประยุกต์ใช้ในการทำงานมีประโยชน์อย่างไร",
+    options: [
+        "ทำให้งานซับซ้อนขึ้น",
+        "ลดความรับผิดชอบ",
+        "ทำให้ไม่ต้องพัฒนาตนเอง",
+        "เพิ่มขั้นตอนโดยไม่จำเป็น",
+        "ช่วยเพิ่มประสิทธิภาพการทำงาน"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "หากพบว่ามีการทุจริตในองค์กร ควรทำอย่างไร",
+    options: [
+        "เพิกเฉยต่อเหตุการณ์",
+        "รายงานผ่านช่องทางที่องค์กรกำหนด",
+        "เข้าร่วมการทุจริต",
+        "เผยแพร่ข้อมูลโดยไม่ตรวจสอบ",
+        "ปกปิดข้อมูลทั้งหมด"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "การที่องค์กรร่วมกิจกรรมอนุรักษ์สิ่งแวดล้อมแสดงถึงสิ่งใด",
+    options: [
+        "การลดจำนวนพนักงาน",
+        "การเพิ่มยอดขายเท่านั้น",
+        "ความรับผิดชอบต่อสังคมและสิ่งแวดล้อม",
+        "การแข่งขันทางธุรกิจ",
+        "การลดต้นทุนเพียงอย่างเดียว"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "การทำงานเป็นทีมที่ดีควรมีลักษณะอย่างไร",
+    options: [
+        "ต่างคนต่างทำโดยไม่ประสานงาน",
+        "ให้หัวหน้าทำงานทั้งหมด",
+        "แข่งขันกันเองตลอดเวลา",
+        "ร่วมมือกันเพื่อให้บรรลุเป้าหมาย",
+        "ไม่แบ่งปันข้อมูล"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "หากสมาชิกในทีมมีความคิดเห็นแตกต่างกัน ควรทำอย่างไร",
+    options: [
+        "ยุติการประชุม",
+        "เลือกความคิดเห็นของคนที่อายุมากที่สุด",
+        "ไม่สนใจความคิดเห็นของผู้อื่น",
+        "ให้หัวหน้าตัดสินใจโดยไม่รับฟัง",
+        "รับฟังและหารือเพื่อหาข้อสรุป"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "เมื่อลูกค้าแจ้งว่าบริการไม่ตรงกับความต้องการ ควรทำอย่างไร",
+    options: [
+        "โต้เถียงกับลูกค้า",
+        "รับฟังและสอบถามรายละเอียดเพิ่มเติม",
+        "ปฏิเสธการให้บริการ",
+        "เพิกเฉยต่อคำร้องเรียน",
+        "โยนความผิดให้เพื่อนร่วมงาน"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "ข้อใดช่วยสร้างความสัมพันธ์ที่ดีในทีม",
+    options: [
+        "กล่าวโทษผู้อื่น",
+        "ปิดบังข้อมูล",
+        "ให้เกียรติและช่วยเหลือกัน",
+        "ไม่ช่วยเหลือสมาชิก",
+        "แบ่งแยกสมาชิกในทีม"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "การแบ่งปันความรู้ให้เพื่อนร่วมงานมีประโยชน์อย่างไร",
+    options: [
+        "ช่วยให้ทีมพัฒนาความสามารถร่วมกัน",
+        "ทำให้เกิดความขัดแย้ง",
+        "ทำให้เสียเวลาเสมอ",
+        "ทำให้สมาชิกแข่งขันกัน",
+        "ทำให้แต่ละคนทำงานไม่ได้"
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "เมื่อได้รับคำสั่งจากหัวหน้างาน ควรทำสิ่งใดก่อน",
+    options: [
+        "เริ่มทำทันทีโดยไม่อ่านรายละเอียด",
+        "ให้เพื่อนทำแทน",
+        "ปฏิเสธคำสั่งทุกครั้ง",
+        "ตรวจสอบและทำความเข้าใจคำสั่ง",
+        "ทำตามความคิดของตนเอง"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "หากคำสั่งมีรายละเอียดไม่ชัดเจน ควรทำอย่างไร",
+    options: [
+        "เดาคำตอบเอง",
+        "หยุดงานโดยไม่แจ้งใคร",
+        "ทำตามความคิดของเพื่อน",
+        "ปฏิเสธคำสั่ง",
+        "สอบถามเพื่อให้เข้าใจตรงกัน"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "หากได้รับคำสั่งให้ส่งเอกสารภายในเวลา 15.00 น. ควรทำอย่างไร",
+    options: [
+        "ส่งวันถัดไป",
+        "วางแผนให้ส่งก่อนหรือภายในเวลาที่กำหนด",
+        "ส่งเมื่อสะดวก",
+        "ไม่จำเป็นต้องส่ง",
+        "ส่งเมื่อหัวหน้าทวงถาม"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "หากหัวหน้ามอบหมายงานผ่านอีเมล ควรปฏิบัติอย่างไร",
+    options: [
+        "ลบอีเมลทิ้ง",
+        "ส่งต่อให้บุคคลอื่นโดยไม่อ่าน",
+        "อ่านรายละเอียดและตรวจสอบสิ่งที่ต้องดำเนินการ",
+        "ไม่ตอบกลับทุกกรณี",
+        "ปิดอีเมลทันที"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "การเลือกวิธีสื่อสารให้เหมาะสมกับงานมีประโยชน์อย่างไร",
+    options: [
+        "ช่วยลดความเข้าใจผิด",
+        "ทำให้ข้อมูลซับซ้อน",
+        "ลดความรับผิดชอบ",
+        "ทำให้ไม่ต้องทำงานร่วมกัน",
+        "เพิ่มความขัดแย้ง"
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "หากมีงานเร่งด่วนหลายงาน ควรทำอย่างไร",
+    options: [
+        "ทำงานที่ชอบก่อน",
+        "เลือกทำงานที่ง่ายที่สุดทั้งหมด",
+        "เลื่อนงานทุกอย่างออกไป",
+        "จัดลำดับความสำคัญของงาน",
+        "รอให้หัวหน้าจัดการทั้งหมด"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "การจัดตารางเวลาทำงานช่วยในเรื่องใด",
+    options: [
+        "ทำให้มีงานเพิ่มขึ้น",
+        "ลดคุณภาพงาน",
+        "ทำให้ไม่ต้องรายงานผล",
+        "ทำให้ไม่ต้องวางแผน",
+        "ช่วยบริหารเวลาได้อย่างมีประสิทธิภาพ"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "หากมีเวลาทำงานจำกัด ควรเลือกวิธีใด",
+    options: [
+        "ทำงานโดยไม่มีแผน",
+        "กำหนดขั้นตอนและเวลาของแต่ละงาน",
+        "หยุดพักจนหมดเวลา",
+        "ทำงานหลายอย่างโดยไม่ตรวจสอบ",
+        "เลื่อนงานออกไปทั้งหมด"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "การใช้ทรัพยากรอย่างมีประสิทธิภาพหมายถึงข้อใด",
+    options: [
+        "ใช้ทรัพยากรให้มากที่สุด",
+        "ซื้ออุปกรณ์ใหม่เสมอ",
+        "ใช้ทรัพยากรอย่างคุ้มค่าและเหมาะสม",
+        "ไม่ใช้ทรัพยากรขององค์กรเลย",
+        "ใช้ทรัพยากรโดยไม่คำนึงถึงต้นทุน"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "เมื่อแผนงานไม่เป็นไปตามกำหนด ควรทำอย่างไร",
+    options: [
+        "ยกเลิกงานทันที",
+        "ปกปิดผลการดำเนินงาน",
+        "โยนความผิดให้สมาชิก",
+        "ตรวจสอบปัญหาและปรับแผน",
+        "หยุดทำงานทั้งหมด"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "ขั้นตอนแรกของการแก้ปัญหาคืออะไร",
+    options: [
+        "ลงมือแก้ไขทันที",
+        "หาผู้รับผิดชอบ",
+        "เปลี่ยนแผนทั้งหมด",
+        "หลีกเลี่ยงปัญหา",
+        "วิเคราะห์และระบุปัญหาให้ชัดเจน"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "หากคอมพิวเตอร์ไม่สามารถเชื่อมต่ออินเทอร์เน็ตได้ ควรทำอย่างไรเป็นอันดับแรก",
+    options: [
+        "ซื้อคอมพิวเตอร์ใหม่",
+        "ตรวจสอบการเชื่อมต่อเครือข่าย",
+        "ลบไฟล์ทั้งหมด",
+        "ปิดเครื่องถาวร",
+        "เปลี่ยนจอคอมพิวเตอร์"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "การรวบรวมข้อมูลก่อนตัดสินใจมีประโยชน์อย่างไร",
+    options: [
+        "ทำให้ไม่ต้องรับผิดชอบ",
+        "ทำให้เกิดปัญหาเพิ่มขึ้น",
+        "ช่วยให้ตัดสินใจได้อย่างมีเหตุผล",
+        "ทำให้ไม่ต้องวางแผน",
+        "ทำให้ตัดสินใจตามความรู้สึก"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "หากลูกค้าได้รับสินค้าผิดรายการ ควรทำอย่างไร",
+    options: [
+        "ตรวจสอบรายการและดำเนินการแก้ไข",
+        "ปฏิเสธความรับผิดชอบ",
+        "ไม่ตอบข้อความลูกค้า",
+        "ให้ลูกค้าแก้ไขเอง",
+        "ยกเลิกคำสั่งซื้อโดยไม่แจ้ง"
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "การตัดสินใจที่ดีควรพิจารณาจากสิ่งใด",
+    options: [
+        "ความชอบส่วนตัวเท่านั้น",
+        "ความคิดเห็นของคนเพียงคนเดียว",
+        "การคาดเดา",
+        "ข้อมูลและผลกระทบที่อาจเกิดขึ้น",
+        "ความสะดวกของตนเองเท่านั้น"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "หากเครื่องจักรเกิดความผิดปกติระหว่างทำงาน ควรทำอย่างไร",
+    options: [
+        "ใช้งานต่อไป",
+        "ให้ผู้ไม่มีความรู้ซ่อม",
+        "ปิดบังปัญหา",
+        "ทดลองใช้งานซ้ำหลายครั้ง",
+        "หยุดใช้งานอย่างปลอดภัยและแจ้งผู้รับผิดชอบ"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "ข้อใดเป็นการแก้ปัญหาอย่างเป็นระบบ",
+    options: [
+        "แก้ไขตามความรู้สึก",
+        "วิเคราะห์สาเหตุ วางแผน ดำเนินการ และประเมินผล",
+        "เปลี่ยนวิธีทุกครั้งโดยไม่ประเมิน",
+        "หลีกเลี่ยงปัญหา",
+        "ทำตามผู้อื่นโดยไม่พิจารณา"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "หากพบข้อมูลในรายงานไม่ตรงกับความเป็นจริง ควรทำอย่างไร",
+    options: [
+        "ส่งรายงานทันที",
+        "ลบข้อมูลทั้งหมด",
+        "ตรวจสอบแหล่งข้อมูลและแก้ไขให้ถูกต้อง",
+        "ไม่แจ้งผู้เกี่ยวข้อง",
+        "เปลี่ยนข้อมูลตามความต้องการ"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "การนำประสบการณ์จากปัญหาที่เคยเกิดขึ้นมาใช้ประโยชน์เรียกว่าอะไร",
+    options: [
+        "การเรียนรู้จากประสบการณ์",
+        "การหลีกเลี่ยงปัญหา",
+        "การทำงานซ้ำ",
+        "การคาดเดา",
+        "การปฏิเสธการเปลี่ยนแปลง"
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "หากมีแนวทางแก้ปัญหาหลายวิธี ควรเลือกวิธีใด",
+    options: [
+        "วิธีที่แพงที่สุด",
+        "วิธีที่ใช้เวลานานที่สุด",
+        "วิธีที่ไม่ต้องตรวจสอบผล",
+        "วิธีที่เหมาะสมกับสถานการณ์และทรัพยากร",
+        "วิธีที่คนส่วนใหญ่เลือกโดยไม่พิจารณา"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "การคิดเป็นระบบหมายถึงข้อใด",
+    options: [
+        "คิดเฉพาะผลลัพธ์สุดท้าย",
+        "ทำงานโดยไม่มีขั้นตอน",
+        "มองเห็นความเชื่อมโยงของส่วนต่าง ๆ",
+        "แยกงานทุกอย่างออกจากกัน",
+        "ทำงานโดยไม่วิเคราะห์ข้อมูล"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "การจัดเรียงขั้นตอนการทำงานมีประโยชน์อย่างไร",
+    options: [
+        "ทำให้ทำงานช้าลงเสมอ",
+        "ช่วยให้ทำงานเป็นลำดับและลดข้อผิดพลาด",
+        "ทำให้ไม่ต้องวางแผน",
+        "เพิ่มความซับซ้อนโดยไม่จำเป็น",
+        "ลดความรับผิดชอบ"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "หากแผนกหนึ่งทำงานล่าช้า อาจส่งผลอย่างไรต่อองค์กร",
+    options: [
+        "ไม่มีผลกระทบใด ๆ",
+        "ทำให้ทุกแผนกทำงานเร็วขึ้น",
+        "ลดภาระงานทั้งหมด",
+        "ทำให้การทำงานมีประสิทธิภาพมากขึ้น",
+        "ส่งผลให้กระบวนการทำงานส่วนอื่นล่าช้าตามไปด้วย"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "ข้อใดแสดงถึงการมองภาพรวมขององค์กร",
+    options: [
+        "สนใจเฉพาะงานของตนเอง",
+        "ไม่สนใจเป้าหมายองค์กร",
+        "ทำงานโดยไม่ประสานงาน",
+        "เข้าใจว่างานแต่ละฝ่ายเชื่อมโยงกันอย่างไร",
+        "ทำงานเฉพาะส่วนที่ได้รับมอบหมายเท่านั้น"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+    question: "การประเมินผลหลังดำเนินงานมีจุดประสงค์ใด",
+    options: [
+        "หาผู้กระทำผิดเท่านั้น",
+        "เพิ่มขั้นตอนการทำงาน",
+        "ตรวจสอบผลและปรับปรุงการทำงานครั้งต่อไป",
+        "ยกเลิกแผนงานทั้งหมด",
+        "ลดจำนวนพนักงาน"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    question: "A: Good morning. How are you today?\nB: __________",
+    options: [
+        "I am a student.",
+        "I am fine, thank you.",
+        "My name is John.",
+        "I live in Chiang Mai.",
+        "I am twenty years old."
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    question: "A: What time does the meeting start?\nB: It starts at 9:00 a.m.\nคำถาม: What time does the meeting start?",
+    options: [
+        "7:00 a.m.",
+        "8:00 a.m.",
+        "9:00 a.m.",
+        "10:00 a.m.",
+        "11:00 a.m."
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    question: "A: Where is the nearest bank?\nB: It is next to the supermarket.\nคำถาม: Where is the bank?",
+    options: [
+        "Behind the school",
+        "In front of the hospital",
+        "Near the airport",
+        "Next to the supermarket",
+        "Opposite the restaurant"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    question: "A: Would you like some coffee?\nB: __________",
+    options: [
+        "Yes, please.",
+        "I am twenty.",
+        "It is Monday.",
+        "I go to work.",
+        "My name is Peter."
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    question: "A: How much is this notebook?\nB: It is 50 baht.\nคำถาม: How much is the notebook?",
+    options: [
+        "20 baht",
+        "30 baht",
+        "40 baht",
+        "60 baht",
+        "50 baht"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    question: "A: What do you do?\nB: I work as a computer technician.\nคำถาม: What is the speaker's occupation?",
+    options: [
+        "Teacher",
+        "Computer technician",
+        "Doctor",
+        "Chef",
+        "Police officer"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    question: "A: Could you help me with this computer?\nB: __________",
+    options: [
+        "I am hungry.",
+        "It is very expensive.",
+        "Of course.",
+        "I live in Bangkok.",
+        "See you tomorrow."
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    question: "A: Why are you late?\nB: Because the traffic was heavy.\nคำถาม: Why was the speaker late?",
+    options: [
+        "Because it was raining.",
+        "Because the bus was broken.",
+        "Because he was sick.",
+        "Because of heavy traffic.",
+        "Because he forgot the time."
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    question: "หากต้องการแนะนำตัวเองเป็นภาษาอังกฤษ ควรพูดว่าอย่างไร",
+    options: [
+        "My name is David.",
+        "How much is it?",
+        "Where are you going?",
+        "See you later.",
+        "What time is it?"
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    question: "หากต้องการขออนุญาตเข้าห้อง ควรใช้ประโยคใด",
+    options: [
+        "Close the door.",
+        "I am very tired.",
+        "Where is the room?",
+        "What is your name?",
+        "May I come in?"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    question: "หากต้องการขอบคุณเพื่อนร่วมงาน ควรพูดว่าอย่างไร",
+    options: [
+        "Never mind.",
+        "Thank you for your help.",
+        "I don't know.",
+        "What happened?",
+        "Good night."
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    question: "หากต้องการถามทางไปสถานีรถไฟ ควรใช้ประโยคใด",
+    options: [
+        "What is your job?",
+        "How old are you?",
+        "Where is the train station?",
+        "What do you want?",
+        "How much does it cost?"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    question: "หากมีคนพูดว่า \"Nice to meet you.\" ควรตอบอย่างไร",
+    options: [
+        "I am hungry.",
+        "Good morning.",
+        "I don't understand.",
+        "Nice to meet you, too.",
+        "See you next week."
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    question: "หากต้องการเสนอความช่วยเหลือแก่ลูกค้า ควรพูดว่าอย่างไร",
+    options: [
+        "Can I help you?",
+        "What are you doing?",
+        "Please leave now.",
+        "I don't care.",
+        "Where do you live?"
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    question: "หากต้องการแจ้งว่าไม่เข้าใจสิ่งที่อีกฝ่ายพูด ควรพูดว่าอย่างไร",
+    options: [
+        "I agree with you.",
+        "That sounds great.",
+        "You are welcome.",
+        "I am ready.",
+        "Could you repeat that, please?"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    question: "หากต้องการปิดการสนทนาทางโทรศัพท์อย่างสุภาพ ควรพูดว่าอย่างไร",
+    options: [
+        "What is your problem?",
+        "Thank you for calling. Goodbye.",
+        "I don't want to talk.",
+        "Call me now.",
+        "Wait for me."
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    group: "s4p1",
+    passage: "<b>อ่านข้อความที่ 1</b>\n\nJohn works at a hotel. He starts work at 8 a.m. every day. His main responsibility is to welcome guests and help them check in.",
+    question: "Where does John work?",
+    options: [
+        "At a school",
+        "At a hospital",
+        "At a hotel",
+        "At a bank",
+        "At a restaurant"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    group: "s4p1",
+    question: "What time does John start work?",
+    options: [
+        "6 a.m.",
+        "7 a.m.",
+        "9 a.m.",
+        "8 a.m.",
+        "10 a.m."
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    group: "s4p1",
+    question: "What is John's main responsibility?",
+    options: [
+        "Cooking food",
+        "Welcoming guests",
+        "Cleaning cars",
+        "Teaching students",
+        "Selling clothes"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    group: "s4p2",
+    passage: "<b>อ่านข้อความที่ 2</b>\n\nNOTICE: The computer room will be closed on Friday for maintenance. Students can use the library computers instead.",
+    question: "Why will the computer room be closed?",
+    options: [
+        "For maintenance",
+        "For a meeting",
+        "For a school trip",
+        "For a holiday",
+        "For a competition"
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    group: "s4p2",
+    question: "Where can students use computers instead?",
+    options: [
+        "At the cafeteria",
+        "At the gym",
+        "At the office",
+        "At the classroom",
+        "At the library"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    group: "s4p3",
+    passage: "<b>อ่านข้อความที่ 3</b>\n\nDear Employees,\nPlease attend the safety training session on Monday at 10 a.m. in the meeting room. All employees are required to attend.",
+    question: "What is the purpose of this message?",
+    options: [
+        "To announce a holiday",
+        "To invite employees to a party",
+        "To inform employees about safety training",
+        "To announce a salary increase",
+        "To cancel a meeting"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    group: "s4p3",
+    question: "Where will the training take place?",
+    options: [
+        "In the cafeteria",
+        "In the library",
+        "In the computer room",
+        "In the meeting room",
+        "In the parking area"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    group: "s4p3",
+    question: "Who must attend the training?",
+    options: [
+        "Only managers",
+        "All employees",
+        "Only new employees",
+        "Only customers",
+        "Only teachers"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    question: "Choose the correct sentence.",
+    options: [
+        "She go to school every day.",
+        "She going to school every day.",
+        "She gone to school every day.",
+        "She are go to school every day.",
+        "She goes to school every day."
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    question: "Choose the correct word.\nI ______ English every day.",
+    options: [
+        "studies",
+        "study",
+        "studying",
+        "studied",
+        "is study"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    question: "Choose the correct sentence.",
+    options: [
+        "He is a teacher.",
+        "He are a teacher.",
+        "He am a teacher.",
+        "He be a teacher.",
+        "He were a teacher."
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    question: "Complete the sentence.\nI have worked here ______ 2024.",
+    options: [
+        "for",
+        "at",
+        "since",
+        "on",
+        "by"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    question: "Choose the correct past tense.\nYesterday, I ______ to the market.",
+    options: [
+        "go",
+        "goes",
+        "going",
+        "went",
+        "gone"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    question: "Choose the correct word.\nShe is interested ______ learning English.",
+    options: [
+        "on",
+        "at",
+        "by",
+        "with",
+        "in"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    question: "Choose the correct sentence for a formal email.",
+    options: [
+        "Hey! What's up?",
+        "Dear Mr. Smith, I am writing to ask for information.",
+        "Give me the information now.",
+        "Send it quickly!",
+        "What's going on?"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+    question: "Choose the correct sentence.",
+    options: [
+        "If I have time, I will help you.",
+        "If I has time, I will help you.",
+        "If I having time, I help you.",
+        "If I had time, I will helps you.",
+        "If I have time, I helping you."
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "อุปกรณ์ใดทำหน้าที่ประมวลผลข้อมูลของคอมพิวเตอร์",
+    options: [
+        "Monitor",
+        "Keyboard",
+        "CPU",
+        "Mouse",
+        "Printer"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "อุปกรณ์ใดใช้สำหรับป้อนข้อมูลเข้าสู่คอมพิวเตอร์",
+    options: [
+        "Keyboard",
+        "Monitor",
+        "Speaker",
+        "Printer",
+        "Projector"
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "RAM มีหน้าที่สำคัญอย่างไร",
+    options: [
+        "แสดงภาพบนหน้าจอ",
+        "พิมพ์เอกสาร",
+        "เชื่อมต่ออินเทอร์เน็ต",
+        "เก็บข้อมูลถาวร",
+        "เก็บข้อมูลชั่วคราวขณะทำงาน"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "อุปกรณ์ใดใช้แสดงผลข้อมูลจากคอมพิวเตอร์",
+    options: [
+        "Mouse",
+        "Monitor",
+        "Keyboard",
+        "Scanner",
+        "Microphone"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "อุปกรณ์ใดใช้สำหรับพิมพ์เอกสารลงบนกระดาษ",
+    options: [
+        "Router",
+        "CPU",
+        "RAM",
+        "Printer",
+        "Webcam"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "อุปกรณ์ใดใช้สำหรับเชื่อมต่อเครือข่ายอินเทอร์เน็ตภายในบ้าน",
+    options: [
+        "Scanner",
+        "Speaker",
+        "Router",
+        "Keyboard",
+        "Projector"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "หน่วยความจำประเภทใดเหมาะสำหรับเก็บข้อมูลระยะยาว",
+    options: [
+        "SSD",
+        "RAM",
+        "Cache",
+        "Register",
+        "Buffer"
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "ข้อใดเป็นอุปกรณ์นำเข้าข้อมูล",
+    options: [
+        "Monitor",
+        "Printer",
+        "Speaker",
+        "Projector",
+        "Scanner"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "ข้อใดเป็นอุปกรณ์แสดงผลเสียง",
+    options: [
+        "Mouse",
+        "Speaker",
+        "Keyboard",
+        "Scanner",
+        "Webcam"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "ข้อใดเป็นประโยชน์ของการทำความสะอาดคอมพิวเตอร์อย่างสม่ำเสมอ",
+    options: [
+        "ทำให้ความจุเพิ่มขึ้นทันที",
+        "ทำให้ไม่ต้องใช้ระบบปฏิบัติการ",
+        "ทำให้ไม่ต้องสำรองข้อมูล",
+        "ช่วยลดฝุ่นและความร้อนสะสม",
+        "ทำให้ความเร็วอินเทอร์เน็ตเพิ่มขึ้นเสมอ"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "ข้อใดเป็นตัวอย่างของระบบปฏิบัติการคอมพิวเตอร์",
+    options: [
+        "Microsoft Word",
+        "Adobe Photoshop",
+        "Windows 11",
+        "Google Chrome",
+        "Microsoft Excel"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "โปรแกรม Microsoft Word ใช้สำหรับงานประเภทใด",
+    options: [
+        "พิมพ์และจัดรูปแบบเอกสาร",
+        "ตัดต่อวิดีโอ",
+        "ออกแบบฐานข้อมูลเครือข่าย",
+        "ควบคุมเครื่องพิมพ์",
+        "เขียนโปรแกรมเกมเท่านั้น"
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "Microsoft Excel เหมาะสำหรับการทำงานประเภทใด",
+    options: [
+        "วาดภาพสามมิติ",
+        "ตัดต่อเสียง",
+        "สร้างภาพยนตร์",
+        "สร้างงานนำเสนอเท่านั้น",
+        "คำนวณและจัดการข้อมูลในตาราง"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "โปรแกรมใดเหมาะสำหรับสร้างงานนำเสนอ",
+    options: [
+        "Notepad",
+        "Microsoft PowerPoint",
+        "Calculator",
+        "File Explorer",
+        "Paint"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "หากต้องการค้นหาไฟล์ใน Windows ควรใช้เครื่องมือใด",
+    options: [
+        "Taskbar",
+        "Recycle Bin",
+        "Control Panel",
+        "File Explorer",
+        "Paint"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "การลบไฟล์ไปยัง Recycle Bin มีความหมายอย่างไร",
+    options: [
+        "ไฟล์ถูกส่งไปยังอีเมล",
+        "ไฟล์ถูกอัปโหลดขึ้นอินเทอร์เน็ต",
+        "ไฟล์ถูกย้ายไปยังถังขยะและอาจกู้คืนได้",
+        "ไฟล์ถูกเปลี่ยนชื่อ",
+        "ไฟล์ถูกเข้ารหัสทันที"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "การอัปเดตระบบปฏิบัติการมีประโยชน์อย่างไร",
+    options: [
+        "ช่วยปรับปรุงความปลอดภัยและแก้ไขข้อผิดพลาด",
+        "ทำให้ไม่ต้องใช้รหัสผ่าน",
+        "ลบข้อมูลทุกไฟล์โดยอัตโนมัติ",
+        "ทำให้ไม่ต้องใช้โปรแกรมป้องกันไวรัส",
+        "ทำให้คอมพิวเตอร์ไม่ต้องเชื่อมต่ออินเทอร์เน็ต"
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "ข้อใดเป็นวิธีปิดคอมพิวเตอร์ที่เหมาะสม",
+    options: [
+        "ถอดปลั๊กทันทีทุกครั้ง",
+        "ปิดหน้าจออย่างเดียว",
+        "กดปุ่มรีเซ็ต",
+        "ถอดสายทุกเส้นขณะทำงาน",
+        "ใช้คำสั่ง Shut down ผ่านระบบปฏิบัติการ"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "การสำรองข้อมูล (Backup) หมายถึงอะไร",
+    options: [
+        "การลบข้อมูลเก่า",
+        "การคัดลอกข้อมูลเก็บไว้อีกแห่งเพื่อป้องกันข้อมูลสูญหาย",
+        "การเปลี่ยนชื่อไฟล์",
+        "การส่งข้อมูลให้ผู้อื่น",
+        "การปิดคอมพิวเตอร์"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "นามสกุลไฟล์ใดเป็นไฟล์เอกสาร PDF",
+    options: [
+        ".jpg",
+        ".mp3",
+        ".exe",
+        ".pdf",
+        ".mp4"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "หากต้องการบีบอัดไฟล์หลายไฟล์ให้อยู่ในไฟล์เดียว ควรใช้รูปแบบใด",
+    options: [
+        ".mp3",
+        ".jpg",
+        ".zip",
+        ".html",
+        ".wav"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "การจัดเก็บไฟล์แยกเป็นโฟลเดอร์ตามประเภทมีประโยชน์อย่างไร",
+    options: [
+        "ช่วยให้ค้นหาและจัดการไฟล์ได้ง่าย",
+        "ทำให้ไฟล์มีขนาดใหญ่ขึ้น",
+        "ทำให้ข้อมูลสูญหาย",
+        "ทำให้คอมพิวเตอร์ทำงานช้าลงเสมอ",
+        "ทำให้ไฟล์เปิดไม่ได้"
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "ข้อใดเป็นการตั้งชื่อไฟล์ที่เหมาะสม",
+    options: [
+        "123456",
+        "aaa",
+        "test",
+        "ไม่มีชื่อ",
+        "รายงานการประชุม_ธันวาคม2568"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "การซิงก์ข้อมูล (Synchronization) หมายถึงอะไร",
+    options: [
+        "การลบไฟล์ทั้งหมด",
+        "การทำให้ข้อมูลระหว่างอุปกรณ์หรือระบบมีความสอดคล้องกัน",
+        "การปิดอินเทอร์เน็ต",
+        "การเปลี่ยนรหัสผ่าน",
+        "การติดตั้งระบบปฏิบัติการใหม่"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "หากต้องการป้องกันข้อมูลสูญหายจากอุปกรณ์เสียหาย ควรทำอย่างไร",
+    options: [
+        "เก็บข้อมูลไว้ในอุปกรณ์เดียว",
+        "ไม่บันทึกข้อมูล",
+        "ปิดเครื่องทุกวัน",
+        "สำรองข้อมูลไว้หลายแหล่งอย่างเหมาะสม",
+        "ลบไฟล์ที่ไม่ใช้งานทั้งหมด"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "โปรแกรมใดเป็นเว็บเบราว์เซอร์",
+    options: [
+        "Microsoft Excel",
+        "Adobe Photoshop",
+        "Google Chrome",
+        "Windows Defender",
+        "Calculator"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "Search Engine มีหน้าที่อะไร",
+    options: [
+        "ค้นหาข้อมูลบนอินเทอร์เน็ต",
+        "พิมพ์เอกสาร",
+        "ตัดต่อภาพ",
+        "จัดการไฟล์ในเครื่อง",
+        "สแกนเอกสาร"
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "ข้อใดเป็นตัวอย่างของ Search Engine",
+    options: [
+        "Microsoft Word",
+        "PowerPoint",
+        "Windows",
+        "Paint",
+        "Google"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "หากต้องการค้นหาข้อมูลให้ตรงกับความต้องการ ควรทำอย่างไร",
+    options: [
+        "พิมพ์คำค้นหาที่กว้างที่สุด",
+        "ใช้คำค้นหาที่เฉพาะเจาะจง",
+        "ค้นหาโดยไม่ใช้คำสำคัญ",
+        "เปิดเว็บไซต์ทุกแห่ง",
+        "ใช้คำค้นหาที่ไม่เกี่ยวข้อง"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "HTTPS บนหน้าเว็บไซต์แสดงถึงสิ่งใด",
+    options: [
+        "เว็บไซต์ไม่มีโฆษณา",
+        "เว็บไซต์ไม่มีไวรัสแน่นอน",
+        "เว็บไซต์เป็นของรัฐบาลเท่านั้น",
+        "มีการเข้ารหัสการสื่อสารระหว่างเบราว์เซอร์กับเว็บไซต์",
+        "เว็บไซต์ไม่ต้องใช้รหัสผ่าน"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "ก่อนนำข้อมูลจากเว็บไซต์มาใช้ทำรายงาน ควรทำอย่างไร",
+    options: [
+        "ตรวจสอบแหล่งที่มาและความน่าเชื่อถือ",
+        "คัดลอกทันทีโดยไม่ตรวจสอบ",
+        "เชื่อข้อมูลทุกเว็บไซต์",
+        "ลบชื่อผู้เขียนออก",
+        "เปลี่ยนข้อมูลตามความต้องการ"
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "ข้อใดเป็นพฤติกรรมการใช้อินเทอร์เน็ตที่เหมาะสม",
+    options: [
+        "เผยแพร่ข่าวโดยไม่ตรวจสอบ",
+        "เปิดเผยรหัสผ่านให้ผู้อื่น",
+        "ใช้ถ้อยคำสุภาพและเคารพผู้อื่น",
+        "ส่งข้อความรบกวนผู้อื่น",
+        "ดาวน์โหลดไฟล์จากทุกเว็บไซต์"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "หากพบข้อมูลที่อาจเป็นข่าวปลอม ควรทำอย่างไร",
+    options: [
+        "แชร์ทันที",
+        "เชื่อข้อมูลนั้นทันที",
+        "ส่งต่อให้เพื่อนทุกคน",
+        "แสดงความคิดเห็นโดยไม่อ่าน",
+        "ตรวจสอบกับแหล่งข่าวที่น่าเชื่อถือก่อนเผยแพร่"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "โปรแกรมใดเหมาะสำหรับการประชุมทางวิดีโอออนไลน์",
+    options: [
+        "Paint",
+        "Microsoft Teams",
+        "Notepad",
+        "Calculator",
+        "File Explorer"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "ข้อใดเป็นองค์ประกอบสำคัญของอีเมล",
+    options: [
+        "สีพื้นหลังและรูปภาพ",
+        "ขนาดหน้าจอ",
+        "ความเร็ว CPU",
+        "ที่อยู่อีเมลผู้รับ หัวเรื่อง และเนื้อหา",
+        "รุ่นของคอมพิวเตอร์"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "ช่อง CC ในอีเมลมีไว้เพื่ออะไร",
+    options: [
+        "ส่งสำเนาอีเมลให้ผู้รับอื่นที่ต้องการให้เห็นรายชื่อ",
+        "ลบข้อความ",
+        "แนบไฟล์",
+        "ปิดการส่งอีเมล",
+        "เปลี่ยนรหัสผ่าน"
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "หากต้องการส่งไฟล์เอกสารไปพร้อมกับอีเมล ควรใช้คำสั่งใด",
+    options: [
+        "Reply",
+        "Forward",
+        "Attach file",
+        "Delete",
+        "Spam"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "มารยาทที่ดีในการประชุมออนไลน์คือข้อใด",
+    options: [
+        "เปิดไมโครโฟนตลอดเวลาแม้มีเสียงรบกวน",
+        "พูดแทรกผู้อื่น",
+        "ไม่สนใจผู้พูด",
+        "ออกจากการประชุมโดยไม่แจ้ง",
+        "ปิดไมโครโฟนเมื่อไม่ได้พูด"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "การใช้ปฏิทินออนไลน์มีประโยชน์อย่างไร",
+    options: [
+        "ทำให้คอมพิวเตอร์มีพื้นที่เพิ่มขึ้น",
+        "ช่วยจัดตารางและแจ้งเตือนกิจกรรม",
+        "ใช้แทนระบบปฏิบัติการ",
+        "ป้องกันไวรัสทุกชนิด",
+        "ใช้แทนโปรแกรมพิมพ์งาน"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "ข้อใดเป็นการใช้สื่อสังคมออนไลน์อย่างรับผิดชอบ",
+    options: [
+        "เผยแพร่ข้อมูลส่วนตัวของผู้อื่น",
+        "แสดงความคิดเห็นด้วยถ้อยคำรุนแรง",
+        "ส่งต่อข่าวที่ยังไม่ตรวจสอบ",
+        "เคารพสิทธิและความเป็นส่วนตัวของผู้อื่น",
+        "ใช้บัญชีปลอมหลอกลวงผู้อื่น"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "Cloud Computing หมายถึงอะไร",
+    options: [
+        "การใช้คอมพิวเตอร์โดยไม่ต้องมีไฟฟ้า",
+        "การจัดเก็บข้อมูลเฉพาะในแผ่น CD",
+        "การใช้บริการทรัพยากรคอมพิวเตอร์ผ่านอินเทอร์เน็ต",
+        "การซ่อมแซมคอมพิวเตอร์",
+        "การปิดระบบเครือข่าย"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "ข้อใดเป็นตัวอย่างบริการ Cloud Storage",
+    options: [
+        "Google Drive",
+        "Calculator",
+        "Notepad",
+        "Paint",
+        "Task Manager"
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "ข้อใดเป็นประโยชน์ของการใช้ Google Docs",
+    options: [
+        "ใช้งานได้เฉพาะคอมพิวเตอร์เครื่องเดียว",
+        "ไม่สามารถบันทึกเอกสารได้",
+        "ใช้สำหรับเล่นเกมเท่านั้น",
+        "ไม่สามารถทำงานร่วมกันได้",
+        "สามารถสร้างและแก้ไขเอกสารร่วมกันออนไลน์ได้"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "การชำระเงินด้วย QR Code เป็นตัวอย่างของอะไร",
+    options: [
+        "การพิมพ์เอกสาร",
+        "การทำธุรกรรมทางอิเล็กทรอนิกส์",
+        "การจัดการไฟล์",
+        "การติดตั้งซอฟต์แวร์",
+        "การสำรองข้อมูล"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "ก่อนโอนเงินผ่านแอปพลิเคชันธนาคาร ควรตรวจสอบสิ่งใด",
+    options: [
+        "สีของแอปพลิเคชัน",
+        "รุ่นของโทรศัพท์",
+        "จำนวนแอปในเครื่อง",
+        "ชื่อผู้รับและจำนวนเงิน",
+        "ภาพพื้นหลังของโทรศัพท์"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "ข้อใดเป็นวิธีลดความเสี่ยงจากการทำธุรกรรมออนไลน์",
+    options: [
+        "ใช้รหัสผ่านเดียวกันทุกบัญชี",
+        "เปิดเผยรหัส OTP ให้ผู้อื่น",
+        "ใช้แอปพลิเคชันและเว็บไซต์ทางการ",
+        "คลิกลิงก์จากข้อความทุกข้อความ",
+        "บันทึกรหัสผ่านไว้ในเว็บไซต์ที่ไม่รู้จัก"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "หากได้รับข้อความแจ้งให้กรอกข้อมูลบัญชีธนาคารผ่านลิงก์ที่ไม่รู้จัก ควรทำอย่างไร",
+    options: [
+        "ไม่กดลิงก์และตรวจสอบกับธนาคารโดยตรง",
+        "กรอกข้อมูลทันที",
+        "ส่งรหัส OTP ให้ผู้ส่ง",
+        "ส่งข้อความต่อให้เพื่อน",
+        "ดาวน์โหลดไฟล์แนบทั้งหมด"
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "ข้อใดเป็นประโยชน์ของระบบพาณิชย์อิเล็กทรอนิกส์ (E-Commerce)",
+    options: [
+        "ซื้อขายสินค้าได้เฉพาะในร้านค้า",
+        "ไม่สามารถรับชำระเงินออนไลน์ได้",
+        "ใช้ได้เฉพาะบริษัทขนาดใหญ่",
+        "ไม่สามารถเข้าถึงลูกค้าต่างพื้นที่ได้",
+        "ช่วยให้ซื้อขายสินค้าและบริการผ่านอินเทอร์เน็ตได้"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "รหัสผ่านแบบใดมีความปลอดภัยมากกว่า",
+    options: [
+        "123456",
+        "Password",
+        "Ab#72mQ9!x",
+        "111111",
+        "วันเดือนปีเกิด"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "การยืนยันตัวตนแบบสองขั้นตอน (2FA) มีประโยชน์อย่างไร",
+    options: [
+        "เพิ่มความปลอดภัยในการเข้าสู่ระบบ",
+        "ทำให้ไม่ต้องใช้รหัสผ่าน",
+        "ทำให้ไม่ต้องใช้อินเทอร์เน็ต",
+        "ทำให้ข้อมูลถูกลบ",
+        "ทำให้บัญชีเปิดเผยต่อสาธารณะ"
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "Malware หมายถึงอะไร",
+    options: [
+        "โปรแกรมจัดการเอกสาร",
+        "โปรแกรมตัดต่อภาพ",
+        "โปรแกรมเล่นเพลง",
+        "ซอฟต์แวร์ที่ถูกสร้างขึ้นเพื่อก่ออันตรายหรือสร้างความเสียหาย",
+        "โปรแกรมคำนวณตัวเลข"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "โปรแกรม Antivirus มีหน้าที่อะไร",
+    options: [
+        "สร้างงานนำเสนอ",
+        "ตรวจจับและป้องกันซอฟต์แวร์อันตราย",
+        "พิมพ์เอกสาร",
+        "จัดการตารางเวลา",
+        "เพิ่มความจุของ RAM"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "Phishing คืออะไร",
+    options: [
+        "การสำรองข้อมูล",
+        "การติดตั้งโปรแกรม",
+        "การจัดการไฟล์",
+        "การอัปเดตระบบ",
+        "การหลอกลวงเพื่อขโมยข้อมูลส่วนบุคคล"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "หากพบว่าบัญชีออนไลน์ถูกเข้าสู่ระบบโดยบุคคลอื่น ควรทำอย่างไร",
+    options: [
+        "ปล่อยไว้โดยไม่ดำเนินการ",
+        "ลบบัญชีอีเมลทั้งหมด",
+        "เปลี่ยนรหัสผ่านและตรวจสอบความปลอดภัยของบัญชี",
+        "แจ้งรหัสผ่านให้เพื่อนช่วยตรวจสอบ",
+        "ปิดโทรศัพท์ถาวร"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "การใช้ Wi-Fi สาธารณะควรระมัดระวังเรื่องใด",
+    options: [
+        "หลีกเลี่ยงการทำธุรกรรมสำคัญผ่านเครือข่ายที่ไม่น่าเชื่อถือ",
+        "เปิดเผยรหัสผ่านทุกบัญชี",
+        "ดาวน์โหลดไฟล์ทุกประเภท",
+        "ปิดระบบรักษาความปลอดภัย",
+        "แชร์ข้อมูลส่วนตัวให้ทุกคน"
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "ข้อใดเป็นข้อมูลส่วนบุคคล",
+    options: [
+        "ชื่อจังหวัด",
+        "ชื่อเดือน",
+        "ชื่อวันในสัปดาห์",
+        "เลขประจำตัวประชาชน",
+        "ชื่อฤดูกาล"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "เหตุใดจึงไม่ควรเปิดเผยรหัส OTP ให้บุคคลอื่น",
+    options: [
+        "เพราะทำให้โทรศัพท์ร้อน",
+        "เพราะอาจทำให้ผู้อื่นเข้าถึงบัญชีหรือทำธุรกรรมแทนเราได้",
+        "เพราะทำให้อินเทอร์เน็ตช้า",
+        "เพราะทำให้แบตเตอรี่หมดเร็ว",
+        "เพราะทำให้หน้าจอเสียหาย"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "การสำรองข้อมูลเป็นประจำช่วยป้องกันปัญหาใด",
+    options: [
+        "การเปิดเว็บไซต์",
+        "การพิมพ์เอกสาร",
+        "การใช้งานเมาส์",
+        "การปรับความสว่างหน้าจอ",
+        "การสูญหายของข้อมูล"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "ข้อใดเป็นตัวอย่างของการละเมิดความเป็นส่วนตัวทางดิจิทัล",
+    options: [
+        "ตั้งรหัสผ่านส่วนตัว",
+        "สำรองข้อมูลของตนเอง",
+        "นำภาพหรือข้อมูลส่วนตัวของผู้อื่นไปเผยแพร่โดยไม่ได้รับอนุญาต",
+        "อัปเดตโปรแกรม",
+        "ออกจากระบบหลังใช้งาน"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "หากได้รับไฟล์แนบจากอีเมลที่ไม่รู้จัก ควรทำอย่างไร",
+    options: [
+        "ตรวจสอบผู้ส่งและความน่าเชื่อถือก่อนเปิดไฟล์",
+        "เปิดไฟล์ทันที",
+        "ดาวน์โหลดทุกไฟล์",
+        "ส่งต่อให้เพื่อน",
+        "ปิดโปรแกรมป้องกันไวรัสก่อนเปิด"
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "ลิขสิทธิ์มีวัตถุประสงค์สำคัญอย่างไร",
+    options: [
+        "ทำให้ทุกคนใช้ผลงานได้โดยไม่ต้องขออนุญาต",
+        "ป้องกันการใช้อินเทอร์เน็ต",
+        "จำกัดการเข้าถึงข้อมูลทุกประเภท",
+        "คุ้มครองสิทธิของผู้สร้างสรรค์ผลงาน",
+        "ห้ามเผยแพร่ผลงานทุกชนิด"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "หากต้องการนำภาพจากอินเทอร์เน็ตมาใช้ในรายงาน ควรทำอย่างไร",
+    options: [
+        "นำมาใช้ได้ทันทีทุกภาพ",
+        "ตรวจสอบสิทธิการใช้งานและอ้างอิงแหล่งที่มา",
+        "ลบชื่อเจ้าของภาพออก",
+        "เปลี่ยนสีภาพแล้วถือว่าเป็นของตนเอง",
+        "นำภาพมาใช้โดยไม่ต้องตรวจสอบ"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "Digital Footprint หมายถึงอะไร",
+    options: [
+        "รอยเท้าบนพื้นดิน",
+        "ขนาดพื้นที่จัดเก็บข้อมูล",
+        "ความเร็วในการดาวน์โหลด",
+        "ระบบปฏิบัติการของคอมพิวเตอร์",
+        "ร่องรอยข้อมูลที่เกิดจากการใช้งานดิจิทัล"
+    ],
+    answer: 4,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "การกลั่นแกล้งทางอินเทอร์เน็ตเรียกว่าอะไร",
+    options: [
+        "Cloud Computing",
+        "E-Commerce",
+        "Cyberbullying",
+        "Data Backup",
+        "Online Banking"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "ข้อใดเป็นการใช้เทคโนโลยีอย่างมีจริยธรรม",
+    options: [
+        "เคารพสิทธิและไม่ละเมิดข้อมูลของผู้อื่น",
+        "คัดลอกผลงานผู้อื่นเป็นของตนเอง",
+        "เผยแพร่ข้อมูลเท็จ",
+        "เข้าถึงบัญชีผู้อื่นโดยไม่ได้รับอนุญาต",
+        "ใช้โปรแกรมละเมิดลิขสิทธิ์"
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "หากพบเห็นการกลั่นแกล้งบุคคลอื่นบนสื่อสังคมออนไลน์ ควรทำอย่างไร",
+    options: [
+        "ร่วมแสดงความคิดเห็นโจมตี",
+        "แชร์ข้อความเพื่อความสนุก",
+        "สนับสนุนการกลั่นแกล้ง",
+        "ไม่ร่วมเผยแพร่และรายงานเนื้อหาที่ไม่เหมาะสม",
+        "นำข้อมูลส่วนตัวของผู้ถูกกลั่นแกล้งมาเผยแพร่"
+    ],
+    answer: 3,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "ข้อใดเป็นการใช้ AI อย่างเหมาะสมในการศึกษา",
+    options: [
+        "นำคำตอบทั้งหมดไปส่งโดยไม่ตรวจสอบ",
+        "ใช้ AI เป็นเครื่องมือช่วยเรียนรู้และตรวจสอบความถูกต้อง",
+        "ใช้ AI สร้างข้อมูลเท็จ",
+        "นำผลงานผู้อื่นมาอ้างว่าเป็นของตนเอง",
+        "ใช้ AI เพื่อหลอกลวงผู้อื่น"
+    ],
+    answer: 1,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "หากต้องการวิเคราะห์ยอดขายรายเดือน ควรใช้โปรแกรมใด",
+    options: [
+        "Paint",
+        "Notepad",
+        "Microsoft Excel",
+        "Windows Media Player",
+        "Calculator เพียงอย่างเดียว"
+    ],
+    answer: 2,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "การใช้ระบบประชุมออนไลน์ช่วยองค์กรในด้านใด",
+    options: [
+        "ลดข้อจำกัดด้านสถานที่ในการประชุม",
+        "ทำให้ไม่ต้องสื่อสารกัน",
+        "ทำให้ข้อมูลสูญหาย",
+        "เพิ่มค่าเดินทาง",
+        "ทำให้ไม่ต้องวางแผนงาน"
+    ],
+    answer: 0,
+    explanation: ""
+    },
+    {
+    topic: "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ",
+    question: "หากองค์กรต้องการให้พนักงานทำงานร่วมกันบนเอกสารเดียวกันแบบออนไลน์ ควรเลือกใช้เครื่องมือใด",
+    options: [
+        "โปรแกรมเครื่องคิดเลข",
+        "โปรแกรมเล่นเพลง",
+        "โปรแกรมดูภาพ",
+        "โปรแกรมวาดภาพพื้นฐาน",
+        "Google Docs"
+    ],
+    answer: 4,
+    explanation: ""
+    },
 ];
 
 // ข้อสอบที่ใช้จริงในแต่ละรอบ (สุ่มลำดับข้อและลำดับตัวเลือก ใหม่ทุกครั้งที่เริ่มสอบ)
@@ -976,8 +2927,15 @@ function shuffleArray(arr) {
 
 function buildShuffledQuestions() {
     // เลือกเฉพาะข้อสอบของหัวข้อที่ผู้สอบเลือก
-    const ids = questionBank.map((q, id) => id).filter(id =>
-        currentTopic === "__all__" || questionBank[id].topic === currentTopic);
+    const setTopics = currentTopic.startsWith("set:")
+        ? TOPIC_SETS[Number(currentTopic.slice(4))].topics
+        : null;
+    const ids = questionBank.map((q, id) => id).filter(id => {
+        const t = questionBank[id].topic;
+        if (currentTopic === "__all__") return true;
+        if (setTopics) return setTopics.includes(t);
+        return t === currentTopic;
+    });
 
     // ข้อที่มี group เดียวกันรวมเป็นก้อนเดียว (เรียงตามลำดับที่เขียนไว้)
     const units = [];
@@ -1429,7 +3387,7 @@ function startExam(topic) {
     if (!topic) return;
 currentTopic = topic;
 document.getElementById("examTopic").textContent =
-    "หัวข้อ: " + (topic === "__all__" ? "ทุกหัวข้อ" : ((TOPIC_INFO[topic] || {}).label || topic));
+    "หัวข้อ: " + ((topic === "__all__" || topic.startsWith("set:")) ? "ทุกหัวข้อ" : ((TOPIC_INFO[topic] || {}).label || topic));
 
     examStarted = true;
     document.body.classList.add("exam-locked");
@@ -2107,51 +4065,97 @@ const TOPIC_INFO = {
     label: "องค์ประกอบที่ 8 สมรรถนะเทคโนโลยีดิจิทัล (Digital Literacy)",
     icon: "📘"
     },
+    "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ": {
+        label: "ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน (46 ข้อ)",
+        icon: "📕"
+    },
+    "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ": {
+        label: "ส่วนที่ 2 สมรรถนะภาษาอังกฤษ (CEFR) (32 ข้อ)",
+        icon: "📗"
+    },
+    "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ": {
+        label: "ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล (70 ข้อ)",
+        icon: "📘"
+    },
 };
 
+const TOPIC_SETS = [
+    {
+        title: "ชุดที่1 รหัสวิชา 51 สมรรถนะที่จำเป็นในการเข้าสู่อาชีพ จำนวน 148 ข้อ",
+        topics: [
+            "สมรรถนะที่จำเป็นในการทำงานจำนวน 46 ข้อ แบบ ปรนัย 5 ตัวเลือก",
+            "องค์ประกอบที่ 7 สมรรถนะภาษาอังกฤษ โดยใช้แนวทางแบบ CEFR (English Competency)"
+        ]
+    },
+    {
+        title: "ชุดที่4 รหัสวิชา 51 สมรรถนะที่จำเป็นในการเข้าสู่อาชีพ จำนวน 148 ข้อ",
+        topics: [
+            "ชุดที่4 ส่วนที่ 1 สมรรถนะที่จำเป็นในการทำงาน 46 ข้อ",
+            "ชุดที่4 ส่วนที่ 2 สมรรถนะภาษาอังกฤษ CEFR 32 ข้อ",
+            "ชุดที่4 ส่วนที่ 3 สมรรถนะเทคโนโลยีดิจิทัล 70 ข้อ"
+        ]
+    }
+];
+
 function setupTopics() {
-    const list = document.getElementById("topicList");
-    list.innerHTML = "";
+    const wrap = document.getElementById("topicSets");
+    wrap.innerHTML = "";
 
-    const topics = [...new Set(questionBank.map(q => q.topic))];
-    const items = topics.map(t => ({
-    value: t,
-    label: (TOPIC_INFO[t] || {}).label || t,
-    icon: (TOPIC_INFO[t] || {}).icon || "📘",
-    count: questionBank.filter(q => q.topic === t).length,
-    all: false
-}));
-    items.push({
-        value: "__all__",
-        label: "ทุกหัวข้อ",
-        icon: "📚",
-        count: questionBank.length,
-        all: true
-    });
+    TOPIC_SETS.forEach((set, setIndex) => {
 
-    items.forEach(item => {
-        const btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = "topic-card" + (item.all ? " topic-all" : "");
-        btn.innerHTML = `
-            <span class="topic-icon">${item.icon}</span>
-            <span class="topic-name">${escapeHTML(item.label)}</span>
-            <span class="topic-meta">
-                <span>📝 ${item.count} ข้อ</span>
-                <span>⏱ ${EXAM_MINUTES} นาที</span>
-            </span>
-            <span class="topic-go">เริ่มสอบหัวข้อนี้ →</span>
-        `;
-        btn.addEventListener("click", () => {
-            showDialog({
-                title: "เริ่มทำข้อสอบ",
-                message: `หัวข้อ: ${item.label}\nเมื่อเริ่มแล้วจะจับเวลาทันที`,
-                confirmText: "เริ่มสอบ",
-                cancelText: "ยกเลิก",
-                onConfirm: () => startExam(item.value)
-            });
+        const heading = document.createElement("div");
+        heading.className = "section-heading";
+        heading.innerHTML = `<h2>${escapeHTML(set.title)}</h2>`;
+
+        const box = document.createElement("div");
+        box.className = "instruction-box";
+        box.style.marginBottom = "28px";
+        const list = document.createElement("div");
+        list.className = "topic-list";
+        box.appendChild(list);
+
+        const items = set.topics.map(t => ({
+            value: t,
+            label: (TOPIC_INFO[t] || {}).label || t,
+            icon: (TOPIC_INFO[t] || {}).icon || "📘",
+            count: questionBank.filter(q => q.topic === t).length,
+            all: false
+        }));
+        items.push({
+            value: "set:" + setIndex,
+            label: "ทุกหัวข้อ",
+            icon: "📚",
+            count: questionBank.filter(q => set.topics.includes(q.topic)).length,
+            all: true
         });
-        list.appendChild(btn);
+
+        items.forEach(item => {
+            const btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = "topic-card" + (item.all ? " topic-all" : "");
+            btn.innerHTML = `
+                <span class="topic-icon">${item.icon}</span>
+                <span class="topic-name">${escapeHTML(item.label)}</span>
+                <span class="topic-meta">
+                    <span>📝 ${item.count} ข้อ</span>
+                    <span>⏱ ${EXAM_MINUTES} นาที</span>
+                </span>
+                <span class="topic-go">เริ่มสอบหัวข้อนี้ →</span>
+            `;
+            btn.addEventListener("click", () => {
+                showDialog({
+                    title: "เริ่มทำข้อสอบ",
+                    message: `หัวข้อ: ${item.label}\nเมื่อเริ่มแล้วจะจับเวลาทันที`,
+                    confirmText: "เริ่มสอบ",
+                    cancelText: "ยกเลิก",
+                    onConfirm: () => startExam(item.value)
+                });
+            });
+            list.appendChild(btn);
+        });
+
+        wrap.appendChild(heading);
+        wrap.appendChild(box);
     });
 }
 
@@ -2261,8 +4265,8 @@ function setupThemePicker() {
 
 setupThemePicker();
 
-setupTopics();
 restoreCandidate();
+setupTopics();
 flushPending();
 // ========================================
 // อัปเดตกล่องข้อมูลผู้เข้าสอบแบบเรียลไทม์
