@@ -4160,6 +4160,39 @@ function setupTopics() {
 }
 
 // ========================================
+// แสดงรายการชุดข้อสอบในหน้าแรก (สร้างจาก TOPIC_SETS อัตโนมัติ)
+// ========================================
+
+function setupHomeSets() {
+    const box = document.getElementById("homeSets");
+    if (!box) return;
+    box.innerHTML = "";
+
+    TOPIC_SETS.forEach(set => {
+        let total = 0;
+
+        const lines = set.topics.map(t => {
+            const count = questionBank.filter(q => q.topic === t).length;
+            total += count;
+            const info = TOPIC_INFO[t] || {};
+            return `<p style="font-size:14px;font-weight:normal;color:var(--text-2);margin:6px 0;">` +
+                `${info.icon || "📘"} ${escapeHTML(info.label || t)} <strong style="color:var(--primary);">${count} ข้อ</strong></p>`;
+        }).join("");
+
+        const card = document.createElement("div");
+        card.className = "info-card";
+        card.style.textAlign = "left";
+        card.innerHTML = `
+            <h3 style="font-size:17px;margin:0 0 12px;">${escapeHTML(set.title)}</h3>
+            ${lines}
+            <p style="font-size:14px;font-weight:bold;margin-top:12px;">รวม ${total} ข้อ · ${EXAM_MINUTES} นาที</p>
+            <button type="button" class="primary-btn" style="margin-top:14px;" onclick="showPage('instructionPage')">เลือกหัวข้อสอบ →</button>
+        `;
+        box.appendChild(card);
+    });
+}
+
+// ========================================
 // ธีมสี (เลือกสีที่สบายตา)
 // ========================================
 
@@ -4267,6 +4300,7 @@ setupThemePicker();
 
 restoreCandidate();
 setupTopics();
+setupHomeSets();
 flushPending();
 // ========================================
 // อัปเดตกล่องข้อมูลผู้เข้าสอบแบบเรียลไทม์
